@@ -26,6 +26,12 @@
 | **نقطة نهاية `/graphql`** | تسريب المخطط / Batching | [[06-api-and-modern-web/02-graphql/introspection-and-schema-leaks|استخراج مخطط الـ GraphQL]] | \$500 - \$3,500 |
 | **اتصال ويب سوكيت شات (`/ws`)** | CSWSH / حقن إطارات | [[06-api-and-modern-web/03-websockets/cross-site-websocket-hijacking|اختطاف جلسات الويب سوكيت]] | \$1,500 - \$5,000 |
 | **استجابة كاش تحتوي على `X-Cache: HIT`** | Web Cache Poisoning | [[02-edge-and-infrastructure/02-web-cache-poisoning|تسميم وخداع الكاش]] | \$2,000 - \$7,500 |
+| **معالجة XML أو استيراد ملف إكسل (.xlsx)** | XXE Injection و LFI | [[07-server-side-vulnerabilities/05-xxe-injection/xxe-injection|ثغرات حقن الكيانات XXE]] | \$3,000 - \$12,000 |
+| **توليد الفواتير PDF أو تصدير التقارير** | Headless Chrome SSRF & LFI | [[07-server-side-vulnerabilities/01-ssrf/pdf-generators-headless-chrome-ssrf|سرقة الملفات عبر مولدات PDF]] | \$3,000 - \$15,000 |
+| **توكنات Base64 تبدأ بـ rO0 أو Tzoy** | Insecure Deserialization RCE | [[07-server-side-vulnerabilities/04-command-injection-and-ssti/insecure-deserialization|فك التسلسل غير الآمن]] | \$3,000 - \$15,000 |
+| **كائنات JSON متداخلة في NodeJS أو __proto__** | Prototype Pollution to RCE | [[06-api-and-modern-web/04-prototype-pollution/prototype-pollution|تلويث النموذج الأولي]] | \$2,000 - \$10,000 |
+| **نطاق فرعي يظهر خطأ 404 أو NoSuchBucket** | Subdomain Takeover | [[02-edge-and-infrastructure/05-subdomain-takeover|الاستيلاء على النطاقات]] | \$1,000 - \$4,500 |
+| **معامل رابط ينعكس في ترويسات الاستجابة** | CRLF Injection | [[02-edge-and-infrastructure/06-crlf-injection|حقن ترويسات الاستجابة]] | \$500 - \$3,000 |
 
 ---
 
@@ -70,6 +76,8 @@ flowchart TD
 2. [[02-edge-and-infrastructure/02-web-cache-poisoning|02. تسميم الكاش (Web Cache Poisoning)]]
 3. [[02-edge-and-infrastructure/03-web-cache-deception|03. خداع الكاش (Web Cache Deception)]]
 4. [[02-edge-and-infrastructure/04-http-request-smuggling|04. تهريب طلبات HTTP (HTTP Request Smuggling)]]
+5. [[02-edge-and-infrastructure/05-subdomain-takeover|05. الاستيلاء على النطاقات الفرعية (Subdomain Takeover)]]
+6. [[02-edge-and-infrastructure/06-crlf-injection|06. حقن سطر جديد وتسميم الاستجابة (CRLF Injection / HTTP Response Splitting)]]
 
 ---
 
@@ -102,14 +110,16 @@ flowchart TD
 - **REST APIs**: [[06-api-and-modern-web/01-rest-api/hidden-routes-and-versioning|المسارات المخفية وتغيير الإصدارات]] | [[06-api-and-modern-web/01-rest-api/mass-assignment-json-injection|حقن المعاملات Mass Assignment]] | [[06-api-and-modern-web/01-rest-api/excessive-data-exposure|كشف البيانات الزائدة Excessive Data]] | [[06-api-and-modern-web/01-rest-api/bopla-combined-testing|هجوم BOPLA المتكامل]] | [[06-api-and-modern-web/01-rest-api/mass-assignment-full-guide|الدليل الكامل (569 سطراً)]]
 - **GraphQL**: [[06-api-and-modern-web/02-graphql/introspection-and-schema-leaks|استخراج المخطط Introspection]] | [[06-api-and-modern-web/02-graphql/batch-queries-auth-bypass|هجمات التجميع Batching]] | [[06-api-and-modern-web/02-graphql/nested-query-dos|الاستعلامات الدائرية DoS]]
 - **WebSockets**: [[06-api-and-modern-web/03-websockets/cross-site-websocket-hijacking|اختطاف جلسات CSWSH]] | [[06-api-and-modern-web/03-websockets/unauthenticated-frames-and-injection|حقن الإطارات غير المصرح بها]] | [[06-api-and-modern-web/03-websockets/websocket-bugs-full-guide|دليل الويب سوكيت الكامل]]
+- **تسميم النماذج الأولية**: [[06-api-and-modern-web/04-prototype-pollution/prototype-pollution|تلويث الـ Prototype والتصعيد لـ RCE (Prototype Pollution)]]
 
 ---
 
 ### 🖥️ [[07-server-side-vulnerabilities/README|07-server-side-vulnerabilities/]]
-- **SSRF**: [[07-server-side-vulnerabilities/01-ssrf/cloud-metadata-169-254|استهداف ميتاداتا السحابة 169.254]] | [[07-server-side-vulnerabilities/01-ssrf/ip-encoding-and-dns-rebinding|تشفير الـ IP وتجاوز الفلاتر]] | [[07-server-side-vulnerabilities/01-ssrf/blind-ssrf-collaborator|Blind SSRF عبر Collaborator]]
+- **SSRF**: [[07-server-side-vulnerabilities/01-ssrf/cloud-metadata-169-254|استهداف ميتاداتا السحابة 169.254]] | [[07-server-side-vulnerabilities/01-ssrf/ip-encoding-and-dns-rebinding|تشفير الـ IP وتجاوز الفلاتر]] | [[07-server-side-vulnerabilities/01-ssrf/blind-ssrf-collaborator|Blind SSRF عبر Collaborator]] | [[07-server-side-vulnerabilities/01-ssrf/pdf-generators-headless-chrome-ssrf|استهداف مولدات PDF ومتصفح Headless Chrome]]
 - **SQLi & NoSQLi**: [[07-server-side-vulnerabilities/02-sql-and-nosql-injection/union-and-error-based-sqli|الحقن المباشر والقائم على الأخطاء]] | [[07-server-side-vulnerabilities/02-sql-and-nosql-injection/blind-and-time-based-sqli|الحقن الأعمى والزمني]] | [[07-server-side-vulnerabilities/02-sql-and-nosql-injection/nosql-json-operator-injection|حقن مشغلات MongoDB NoSQL]]
 - **رفع الملفات وتخطي المسارات**: [[07-server-side-vulnerabilities/03-file-upload-and-traversal/extension-and-mime-bypasses|تجاوز فلاتر الامتدادات و MIME]] | [[07-server-side-vulnerabilities/03-file-upload-and-traversal/polyglot-and-svg-xss|الملفات الهجينة و SVG XSS / XXE]] | [[07-server-side-vulnerabilities/03-file-upload-and-traversal/path-traversal-and-lfi|تخطي المسارات LFI]]
-- **حقن الأوامر والقوالب**: [[07-server-side-vulnerabilities/04-command-injection-and-ssti/os-command-injection|حقن أوامر النظام OS Command Injection]] | [[07-server-side-vulnerabilities/04-command-injection-and-ssti/template-injection-jinja-twig|حقن محركات القوالب SSTI للوصول لـ RCE]]
+- **حقن الأوامر والقوالب وإلغاء التسلسل**: [[07-server-side-vulnerabilities/04-command-injection-and-ssti/os-command-injection|حقن أوامر النظام OS Command Injection]] | [[07-server-side-vulnerabilities/04-command-injection-and-ssti/template-injection-jinja-twig|حقن محركات القوالب SSTI للوصول لـ RCE]] | [[07-server-side-vulnerabilities/04-command-injection-and-ssti/insecure-deserialization|إلغاء التسلسل غير الآمن (Insecure Deserialization)]]
+- **حقن الكيانات الخارجية XXE**: [[07-server-side-vulnerabilities/05-xxe-injection/xxe-injection|حقن كيانات XML وقراءة الملفات الحساسة (XXE Injection)]]
 
 ---
 

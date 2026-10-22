@@ -37,7 +37,10 @@ flowchart LR
 - [[06-api-and-modern-web/03-websockets/unauthenticated-frames-and-injection|حقن الإطارات غير المصرح بها (Unauthenticated Frames Injection)]]
 - 📖 [[06-api-and-modern-web/03-websockets/websocket-bugs-full-guide|دليل ثغرات الويب سوكيت الكامل (247 سطراً)]]
 
-### 4. [[06-api-and-modern-web/reference/README|reference/]] (شروحات المحادثات التأسيسية)
+### 4. [[06-api-and-modern-web/04-prototype-pollution/README|04-prototype-pollution/]] (تلويث النموذج الأولي)
+- [[06-api-and-modern-web/04-prototype-pollution/prototype-pollution|الدليل الشامل لـ Prototype Pollution من DOM XSS حتى تنفيذ الأوامر RCE]]
+
+### 5. [[06-api-and-modern-web/reference/README|reference/]] (شروحات المحادثات التأسيسية)
 - [[06-api-and-modern-web/reference/chat-bola|شرح تأسيس BOLA وطلبات HTTP (553 سطراً)]]
 - [[06-api-and-modern-web/reference/chat-bfla|شرح تأسيس BFLA والصلاحيات الوظيفية (447 سطراً)]]
 - [[06-api-and-modern-web/reference/chat-mass-assignment|شرح تأسيس Mass Assignment وطريقة التفكير (396 سطراً)]]
