@@ -61,6 +61,7 @@ flowchart TD
 6. [06. استخراج وتخمين الباراميترات المخفية](01-reconnaissance/06-parameter-and-content-fuzzing.md)
 7. [⚡ سير عمل NahamSec و ProjectDiscovery من الفيديو](01-reconnaissance/nahamsec-recon.md)
 8. [🚀 منهجية الاستطلاع المتكاملة وفق أفضل الممارسات الدائمة](01-reconnaissance/nahamsec-best-practice.md)
+9. [🧭 خارطة ربط مخرجات الاستطلاع بالأقسام التسعة والأدوات المتقدمة](01-reconnaissance/nahamsec-recon-to-modules.md)
 
 ---
 

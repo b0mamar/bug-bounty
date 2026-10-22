@@ -32,6 +32,7 @@ flowchart TD
 | [06. فحص وتخمين الباراميترات](06-parameter-and-content-fuzzing.md) | اكتشاف الباراميترات المخفية وفحص المجلدات | `arjun`, `ffuf`, `dirsearch` |
 | [⚡ منهجية وسير عمل NahamSec من الفيديو](nahamsec-recon.md) | سير العمل العملي من الفيديو وإعداد الخادم والـ One-Liner | `pdctl`, `subfinder`, `alterx`, `katana` |
 | [🚀 المنهجية المتكاملة وفق أفضل الممارسات](nahamsec-best-practice.md) | المرجع الشامل والدائم مع سكربت الإنتاج وماذا تفعل بعد الاستطلاع | `dnsx -wd`, `SecretFinder`, `uro`, `arjun` |
+| [🧭 خارطة ربط مخرجات الاستطلاع بالأقسام التسعة](nahamsec-recon-to-modules.md) | جدول توجيه دقيق يربط كل ملف نصي بالقسم والملف المستهدف وأدوات متقدمة | `Shodan`, `FFUF VHost`, `ParamSpider`, `Subzy` |
 
 ---
 
