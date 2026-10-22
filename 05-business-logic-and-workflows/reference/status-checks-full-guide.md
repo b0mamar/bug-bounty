@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[05-business-logic-and-workflows/README|🧠 منطق الأعمال]] / [[05-business-logic-and-workflows/reference/README|📁 reference]]
+
+---
+
 ## السيناريوهات العملية الكاملة لباقي أنواع ثغرات منطق الأعمال
 
 سأكمل لك باقي الحالات مع كل سيناريو ممكن وخطوات عملية في Burp Suite.

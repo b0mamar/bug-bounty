@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[01-reconnaissance/README|🔭 الاستطلاع]]
+
+---
+
 # ⚡ منهجية الاستطلاع الشاملة (NahamSec Recon Methodology)
 
 > **المصدر**: ورشة وسير عمل NahamSec & ProjectDiscovery  

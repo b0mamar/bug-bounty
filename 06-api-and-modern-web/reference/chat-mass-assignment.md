@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[06-api-and-modern-web/README|🚀 واجهات API والويب الحديث]] / [[06-api-and-modern-web/reference/README|📁 reference]]
+
+---
+
 ممتاز — الآن دخلنا في ثغرتين مهمتين جدًا في عالم API:
 
 - **Mass Assignment**

@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[04-authorization-and-access-control/README|🛡️ التحكم بالوصول والصلاحيات]] / [[04-authorization-and-access-control/01-idor-and-bola/README|📁 01-idor-and-bola]]
+
+---
+
 # 🔢 التلاعب بالمعرفات الرقمية والمسارات (Numeric ID & Path Tampering)
 
 > **المرحلة**: 04.1 | **الخطورة**: High / Critical | **متوسط المكافأة**: $1,000 - $4,000

@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/03-two-factor-auth/README|📁 03-two-factor-auth]]
+
+---
+
 # 🔄 التلاعب باستجابة السيرفر وتجاوز 2FA (Response Manipulation)
 
 > **المرحلة**: 03.3 | **الخطورة**: Critical | **متوسط المكافأة**: $2,000 - $6,000

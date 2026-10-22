@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/reference/README|📁 reference]]
+
+---
+
 ## دليل شامل للمصادقة وإدارة الجلسات (Authentication & Session Management)
 
 بعد رحلتنا مع ثغرات BOLA و BFLA ومنطق الأعمال، نصل اليوم إلى الموضوع الأكثر حيوية وتأثيراً: **المصادقة وإدارة الجلسات**. هذا الموضوع هو خط الدفاع الأول والأخير لأي تطبيق. إذا اخترقته، فأنت تملك الحساب كاملاً.

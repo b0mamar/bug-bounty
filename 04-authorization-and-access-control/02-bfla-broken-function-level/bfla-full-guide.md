@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[04-authorization-and-access-control/README|🛡️ التحكم بالوصول والصلاحيات]] / [[04-authorization-and-access-control/02-bfla-broken-function-level/README|📁 02-bfla-broken-function-level]]
+
+---
+
 ## الدليل الشامل لصيد ثغرات BFLA: من الاستطلاع إلى الإبلاغ
 
 بعد أن أتقنت منهجية البحث عن ثغرات BOLA، حان الوقت للانتقال إلى المستوى الأعلى: **ثغرات BFLA (Broken Function Level Authorization)**. هذه الثغرة أكثر خطورة لأنها تسمح للمهاجم بتنفيذ إجراءات (Functions) بدلاً من مجرد عرض بيانات.

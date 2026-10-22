@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[05-business-logic-and-workflows/README|🧠 منطق الأعمال]] / [[05-business-logic-and-workflows/reference/README|📁 reference]]
+
+---
+
 ## السيناريوهات المكملة لثغرات منطق الأعمال (Business Logic Bugs) - الجزء الثاني
 
 أكمل لك هنا السيناريوهات العملية التي فاتتنا في الجزء السابق، بناءً على أحدث تصنيفات OWASP 2025  والتقارير الحقيقية من منصات Bug Bounty .

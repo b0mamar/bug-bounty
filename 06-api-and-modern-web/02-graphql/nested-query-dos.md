@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[06-api-and-modern-web/README|🚀 واجهات API والويب الحديث]] / [[06-api-and-modern-web/02-graphql/README|📁 02-graphql]]
+
+---
+
 # 💥 حجب الخدمة بالاستعلامات المتداخلة (Circular Nested Query DoS)
 
 > **المرحلة**: 06.2 | **الخطورة**: Medium / High | **متوسط المكافأة**: $500 - $2,000

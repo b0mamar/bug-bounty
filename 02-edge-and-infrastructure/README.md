@@ -10,7 +10,7 @@
 
 | الهجوم | الوصف | الخطورة |
 |---|---|---|
-| [01. ترويسات Hop-by-Hop وتجاوز الوكيل](01-reverse-proxy-hop-by-hop-headers.md) | حذف ترويسات المصادقة أو تجاوز WAF عبر `Connection: close` | High |
-| [02. تسميم الكاش (Web Cache Poisoning)](02-web-cache-poisoning.md) | إجبار الكاش على تخزين استجابة خبيثة وتوزيعها للضحايا | High / Critical |
-| [03. خداع الكاش (Web Cache Deception)](03-web-cache-deception.md) | خداع الكاش لتخزين بيانات المستخدم الحساسة في ملف عام | High / Critical |
-| [04. تهريب طلبات HTTP (HTTP Request Smuggling)](04-http-request-smuggling.md) | عدم تزامن الواجهة الأمامية والخلفية (CL.TE / TE.CL) | Critical |
+| [[02-edge-and-infrastructure/01-reverse-proxy-hop-by-hop-headers|01. ترويسات Hop-by-Hop وتجاوز الوكيل]] | حذف ترويسات المصادقة أو تجاوز WAF عبر `Connection: close` | High |
+| [[02-edge-and-infrastructure/02-web-cache-poisoning|02. تسميم الكاش (Web Cache Poisoning)]] | إجبار الكاش على تخزين استجابة خبيثة وتوزيعها للضحايا | High / Critical |
+| [[02-edge-and-infrastructure/03-web-cache-deception|03. خداع الكاش (Web Cache Deception)]] | خداع الكاش لتخزين بيانات المستخدم الحساسة في ملف عام | High / Critical |
+| [[02-edge-and-infrastructure/04-http-request-smuggling|04. تهريب طلبات HTTP (HTTP Request Smuggling)]] | عدم تزامن الواجهة الأمامية والخلفية (CL.TE / TE.CL) | Critical |

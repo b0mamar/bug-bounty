@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[08-client-side-vulnerabilities/README|💻 ثغرات جانب العميل]] / [[08-client-side-vulnerabilities/02-csrf-and-cors/README|📁 02-csrf-and-cors]]
+
+---
+
 # 🎯 تجاوز قيود SameSite وهجمات CSRF الحديثة
 
 > **المرحلة**: 08.2 | **الخطورة**: Medium / High | **متوسط المكافأة**: $500 - $3,000

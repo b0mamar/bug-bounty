@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[09-reporting-and-templates/README|📝 التوثيق والتقارير]]
+
+---
+
 # 📋 نماذج تقارير احترافية جاهزة (HackerOne & Bugcrowd Report Templates)
 
 > **الهدف**: نسخ وتعبئة التقرير باللغة الإنجليزية الرسمية لضمان سرعة الفحص (Triage) من فريق الأمان.

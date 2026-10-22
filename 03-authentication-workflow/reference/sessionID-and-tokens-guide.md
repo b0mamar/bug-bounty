@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/reference/README|📁 reference]]
+
+---
+
 تمام 🔥  
 خلّينا الآن نحول كل الكلام النظري إلى **Workflow عملي حقيقي** يفهمك كيف تعمل Authentication و Session من أول ضغط Login إلى ما يصير المستخدم داخل النظام.
 

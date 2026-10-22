@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[08-client-side-vulnerabilities/README|💻 ثغرات جانب العميل]] / [[08-client-side-vulnerabilities/03-open-redirect-and-clickjacking/README|📁 03-open-redirect-and-clickjacking]]
+
+---
+
 # ↪️ إعادة التوجيه المفتوح وسرقة توكنات OAuth (Open Redirect to Account Takeover)
 
 > **المرحلة**: 08.3 | **الخطورة**: Medium (مستقلة) / Critical (مع OAuth) | **متوسط المكافأة**: $500 - $5,000

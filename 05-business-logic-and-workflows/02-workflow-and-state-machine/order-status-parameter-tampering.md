@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[05-business-logic-and-workflows/README|🧠 منطق الأعمال]] / [[05-business-logic-and-workflows/02-workflow-and-state-machine/README|📁 02-workflow-and-state-machine]]
+
+---
+
 # 🔄 التلاعب بحالة الطلب والملف الشخصي (Order Status Tampering)
 
 > **المرحلة**: 05.2 | **الخطورة**: High / Critical | **متوسط المكافأة**: $1,500 - $6,000

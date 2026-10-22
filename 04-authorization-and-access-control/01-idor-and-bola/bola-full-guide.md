@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[04-authorization-and-access-control/README|🛡️ التحكم بالوصول والصلاحيات]] / [[04-authorization-and-access-control/01-idor-and-bola/README|📁 01-idor-and-bola]]
+
+---
+
 ## **منهجية BOLA بعد الاستطلاع: دليل عملي لاستغلال ثغرات BOLA خطوة بخطوة**
 
 بما أنك أكملت مرحلة الاستطلاع (Recon) باستخدام أدوات Project Discovery، أصبح لديك الآن قائمة بالأصول والنطاقات والروابط. السؤال الأهم: **ماذا تفعل بهذه البيانات لتبدأ البحث عن ثغرات BOLA؟**

@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[05-business-logic-and-workflows/README|🧠 منطق الأعمال]] / [[05-business-logic-and-workflows/02-workflow-and-state-machine/README|📁 02-workflow-and-state-machine]]
+
+---
+
 # 🔁 إعادة تنفيذ العمليات وثغرات التراجع (Action Replay & Undo Flaws)
 
 > **المرحلة**: 05.2 | **الخطورة**: High | **متوسط المكافأة**: $1,000 - $4,000

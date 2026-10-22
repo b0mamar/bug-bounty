@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/05-oauth-sso-and-jwt/README|📁 05-oauth-sso-and-jwt]]
+
+---
+
 # 🔑 كسر مفتاح JWT وتضارب الخوارزميات (Key Confusion & Cracking)
 
 > **المرحلة**: 03.5 | **الخطورة**: High / Critical | **متوسط المكافأة**: $1,500 - $5,000

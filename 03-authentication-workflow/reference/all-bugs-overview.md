@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/reference/README|📁 reference]]
+
+---
+
 ## قائمة شاملة بجميع ثغرات المصادقة وإدارة الجلسات التي يمكنك صيدها في Bug Bounty
 
 ---

@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[08-client-side-vulnerabilities/README|💻 ثغرات جانب العميل]] / [[08-client-side-vulnerabilities/01-xss/README|📁 01-xss]]
+
+---
+
 # 💾 منهجية اكتشاف XSS المخزن (Stored XSS)
 
 > **المرحلة**: 08.1 | **الخطورة**: High / Critical | **متوسط المكافأة**: $1,500 - $6,000

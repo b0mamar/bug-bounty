@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/01-registration/README|📁 01-registration]]
+
+---
+
 ## الدليل العملي لصيد ثغرات التسجيل (Registration Bugs) خطوة بخطوة
 
 سأشرح لك كل ثغرة من الثغرات التي ذكرتها مع **طلبات حقيقية**، **خطوات عملية في Burp Suite**، وكيف تؤكد وجود الثغرة. لنبدأ بالترتيب.

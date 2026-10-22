@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[01-reconnaissance/README|🔭 الاستطلاع]]
+
+---
+
 # 🚀 منهجية الاستطلاع المتكاملة وفق أفضل الممارسات (NahamSec Best Practice Recon)
 
 > **الهدف**: المرجع الثابت والشامل لكل عمليات الاستطلاع (Recon) في مسيرتك في الـ Bug Bounty.  
@@ -254,14 +258,14 @@ flowchart TD
 
 ### 1. الخطوة الأولى (High-Value API & IDOR):
 افتح ملف `idor_targets.txt`. خذ الروابط وضعها في Burp Repeater، ثم اتبع خطوات:
-👉 [دليل فحص BOLA والتلاعب بالمعرفات](../04-authorization-and-access-control/01-idor-and-bola/path-and-numeric-id-tampering.md)
+👉 [[04-authorization-and-access-control/01-idor-and-bola/path-and-numeric-id-tampering|دليل فحص BOLA والتلاعب بالمعرفات]]
 
 ### 2. الخطوة الثانية (صفحات التسجيل والدخول المكتشفة):
 افحص في `httpx_info.txt` عن صفحات `/login`, `/register`, `/forgot-password`، ثم اتبع خطوات:
-👉 [دليل ثغرات التسجيل وتلاعب الصلاحيات](../03-authentication-workflow/01-registration/role-parameter-tampering.md)  
-👉 [دليل تجاوز التحقق بخطوتين 2FA](../03-authentication-workflow/03-two-factor-auth/2fa-response-status-manipulation.md)
+👉 [[03-authentication-workflow/01-registration/role-parameter-tampering|دليل ثغرات التسجيل وتلاعب الصلاحيات]]  
+👉 [[03-authentication-workflow/03-two-factor-auth/2fa-response-status-manipulation|دليل تجاوز التحقق بخطوتين 2FA]]
 
 ### 3. الخطوة الثالثة (نقاط الـ API الحديثة):
 افتح `api_endpoints.txt` وجرب إضافة حقول سرية في طلبات الـ PUT و POST:
-👉 [دليل ثغرات Mass Assignment](../06-api-and-modern-web/01-rest-api/mass-assignment-json-injection.md)
+👉 [[06-api-and-modern-web/01-rest-api/mass-assignment-json-injection|دليل ثغرات Mass Assignment]]
 

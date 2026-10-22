@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[08-client-side-vulnerabilities/README|💻 ثغرات جانب العميل]] / [[08-client-side-vulnerabilities/01-xss/README|📁 01-xss]]
+
+---
+
 # 🔍 ثغرات DOM XSS ومصادر الإدخال ومصبات التنفيذ (DOM Sources & Sinks)
 
 > **المرحلة**: 08.1 | **الخطورة**: Medium / High | **متوسط المكافأة**: $750 - $3,000

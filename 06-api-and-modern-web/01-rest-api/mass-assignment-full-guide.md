@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[06-api-and-modern-web/README|🚀 واجهات API والويب الحديث]] / [[06-api-and-modern-web/01-rest-api/README|📁 01-rest-api]]
+
+---
+
 ## الدليل الشامل لصيد ثغرات Mass Assignment و Excessive Data Exposure: من الصفر إلى الاحتراف
 
 بعد أن أتقنت البحث عن BOLA و BFLA، حان الوقت للتعمق في نوعين آخرين من الثغرات شديدي الأهمية. في الحقيقة، هاتان الثغرتان مرتبطتان لدرجة أن OWASP قام بدمجهما في قائمة أهم 10 ثغرات APIs تحت اسم **BOPLA (Broken Object Property Level Authorization)** .

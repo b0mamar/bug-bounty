@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[04-authorization-and-access-control/README|🛡️ التحكم بالوصول والصلاحيات]] / [[04-authorization-and-access-control/02-bfla-broken-function-level/README|📁 02-bfla-broken-function-level]]
+
+---
+
 # 🔄 تجاوز صلاحيات الدوال عبر تبديل Verbs والترويسات
 
 > **المرحلة**: 04.2 | **الخطورة**: High / Critical | **متوسط المكافأة**: $1,500 - $5,000

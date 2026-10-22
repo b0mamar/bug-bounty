@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/01-registration/README|📁 01-registration]]
+
+---
+
 # 👑 التسجيل بحساب مسؤول عبر تلاعب المعاملات (Role Tampering in Registration)
 
 > **المرحلة**: 03.1 | **الخطورة**: Critical | **متوسط المكافأة**: $2,500 - $7,000

@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/04-password-reset/README|📁 04-password-reset]]
+
+---
+
 ## الدليل العملي لصيد ثغرات استعادة كلمة المرور (Forgot/Reset Password Bugs) خطوة بخطوة
 
 ثغرات استعادة كلمة المرور من أكثر الثغرات قيمة في برامج Bug Bounty لأنها تؤدي مباشرة إلى **الاستيلاء الكامل على الحساب (Account Takeover)** بدون أي تفاعل من الضحية في كثير من الحالات. سأشرح كل ثغرة بطلبات حقيقية وخطوات عملية مستندة إلى تقارير حقيقية.

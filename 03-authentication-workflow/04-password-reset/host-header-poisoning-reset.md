@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/04-password-reset/README|📁 04-password-reset]]
+
+---
+
 # 💉 تسميم ترويسة Host وسرقة رابط استعادة كلمة السر (Host Header Reset Poisoning)
 
 > **المرحلة**: 03.4 | **الخطورة**: High / Critical | **متوسط المكافأة**: $1,500 - $5,000

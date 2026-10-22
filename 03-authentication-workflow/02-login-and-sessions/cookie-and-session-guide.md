@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/02-login-and-sessions/README|📁 02-login-and-sessions]]
+
+---
+
 ## الدليل العملي لصيد ثغرات الكوكيز وإدارة الجلسات (Cookies & Session Management) خطوة بخطوة
 
 بعد رحلتنا مع JWT، نصل الآن إلى ثغرات الكوكيز والجلسات. هذه الثغرات قديمة لكنها لا تزال موجودة في تطبيقات حديثة، وغالباً ما تؤدي إلى **اختطاف كامل للحساب (Account Takeover)**. سأشرح كل ثغرة بطلب حقيقي وخطوات عملية.

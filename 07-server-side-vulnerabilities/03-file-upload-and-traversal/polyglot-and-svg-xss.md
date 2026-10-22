@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[07-server-side-vulnerabilities/README|🖥️ ثغرات جانب الخادم]] / [[07-server-side-vulnerabilities/03-file-upload-and-traversal/README|📁 03-file-upload-and-traversal]]
+
+---
+
 # 🖼️ الملفات الهجينة وحقن SVG XSS / XXE (Polyglots & SVG Injection)
 
 > **المرحلة**: 07.3 | **الخطورة**: Medium / High | **متوسط المكافأة**: $1,000 - $4,000

@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[05-business-logic-and-workflows/README|🧠 منطق الأعمال]] / [[05-business-logic-and-workflows/04-race-conditions-and-concurrency/README|📁 04-race-conditions-and-concurrency]]
+
+---
+
 # 💳 الصرف المزدوج للكوبونات وبطاقات الهدايا (Double-Spending Flaws)
 
 > **المرحلة**: 05.4 | **الخطورة**: Critical | **متوسط المكافأة**: $2,500 - $8,000

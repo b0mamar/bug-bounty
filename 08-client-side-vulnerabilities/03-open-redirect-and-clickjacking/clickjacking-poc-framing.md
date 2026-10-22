@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[08-client-side-vulnerabilities/README|💻 ثغرات جانب العميل]] / [[08-client-side-vulnerabilities/03-open-redirect-and-clickjacking/README|📁 03-open-redirect-and-clickjacking]]
+
+---
+
 # 🖼️ اختطاف النقرات وكتابة صفحة الـ PoC (Clickjacking)
 
 > **المرحلة**: 08.3 | **الخطورة**: Low / Medium | **متوسط المكافأة**: $300 - $1,500

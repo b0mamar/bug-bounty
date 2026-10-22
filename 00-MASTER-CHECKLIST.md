@@ -5,7 +5,7 @@
 
 ---
 
-## 1. فحص معاملات المعرّفات (Parameters with IDs)
+## 1. فحص معاملات المعرّفات (Parameters with IDs) ➡️ [[04-authorization-and-access-control/01-idor-and-bola/path-and-numeric-id-tampering|📖 دليل BOLA / IDOR]]
 *(عند رؤية `id=`, `user_id=`, `account_id=`, `order=`, `doc=`, `file=`)*
 
 - [ ] **IDOR الأساسي**: استبدل المعرف برقم مستخدم آخر (مستخدم B). هل تظهر بياناته؟
@@ -17,7 +17,7 @@
 
 ---
 
-## 2. فحص طلبات التسجيل والدخول وتعديل الحساب (Auth & Profiles)
+## 2. فحص طلبات التسجيل والدخول وتعديل الحساب (Auth & Profiles) ➡️ [[03-authentication-workflow/01-registration/role-parameter-tampering|📖 دليل التسجيل]] | [[03-authentication-workflow/03-two-factor-auth/2fa-response-status-manipulation|📖 دليل 2FA]]
 
 - [ ] **Mass Assignment**: أضف في طلب التسجيل أو تعديل الحساب:
   ```json
@@ -34,7 +34,7 @@
 
 ---
 
-## 3. فحص العمليات المالية وسلة الشراء (Payments & Checkout)
+## 3. فحص العمليات المالية وسلة الشراء (Payments & Checkout) ➡️ [[05-business-logic-and-workflows/01-financial-and-payment-logic/negative-price-and-zero-amount|📖 دليل التلاعب بالسعر]] | [[05-business-logic-and-workflows/04-race-conditions-and-concurrency/single-packet-http2-race|📖 سباق التزامن]]
 
 - [ ] **السعر الصفري والسالب**: جرب إرسال `price: 0.00` أو `price: -100.00`.
 - [ ] **الكمية السالبة**: أضف سلعة رئيسية وسلعة أخرى بكمية `-10`.
@@ -46,7 +46,7 @@
 
 ---
 
-## 4. فحص المعاملات التي تقبل روابط (URLs & File Fetching)
+## 4. فحص المعاملات التي تقبل روابط (URLs & File Fetching) ➡️ [[07-server-side-vulnerabilities/01-ssrf/cloud-metadata-169-254|📖 دليل SSRF وميتاداتا السحابة]]
 *(عند رؤية `url=`, `redirect=`, `image_url=`, `webhook=`, `callback=`)*
 
 - [ ] **SSRF إلى ميتاداتا السحابة**:
@@ -58,7 +58,7 @@
 
 ---
 
-## 5. فحص نماذج رفع الملفات (File Uploads)
+## 5. فحص نماذج رفع الملفات (File Uploads) ➡️ [[07-server-side-vulnerabilities/03-file-upload-and-traversal/extension-and-mime-bypasses|📖 دليل تجاوز فلاتر رفع الملفات]]
 
 - [ ] **رفع شل مباشر**: سمِّ الملف `shell.php` أو `shell.phtml` مع تغيير `Content-Type: image/jpeg`.
 - [ ] **الامتدادات المزدوجة والتخطي**: `shell.php.jpg`, `shell.php%00.jpg`, `shell.pHp`.
@@ -67,7 +67,7 @@
 
 ---
 
-## 6. فحص نصوص الإدخال وحقول البحث (Input Reflection)
+## 6. فحص نصوص الإدخال وحقول البحث (Input Reflection) ➡️ [[08-client-side-vulnerabilities/01-xss/reflected-xss-methodology|📖 دليل XSS]] | [[07-server-side-vulnerabilities/02-sql-and-nosql-injection/union-and-error-based-sqli|📖 دليل SQL Injection]]
 
 - [ ] **فحص الرموز الخاصة**: احقن `'"<>&;` وافحص أي الرموز مرت في الكود المصدري بدون تحويل.
 - [ ] **حمولات XSS السريعة**:
@@ -80,7 +80,7 @@
 
 ---
 
-## 7. فحص الترويسات وإعدادات البروكسي (Headers & Edge)
+## 7. فحص الترويسات وإعدادات البروكسي (Headers & Edge) ➡️ [[02-edge-and-infrastructure/01-reverse-proxy-hop-by-hop-headers|📖 دليل Hop-by-Hop]] | [[02-edge-and-infrastructure/02-web-cache-poisoning|📖 دليل تسميم الكاش]]
 
 - [ ] **Hop-by-Hop Header**: أضف `Connection: close, X-Forwarded-For` للالتفاف على فلاتر WAF.
 - [ ] **CORS Misconfiguration**: أضف `Origin: https://evil.com` أو `Origin: null`. هل تعود الاستجابة بـ `Access-Control-Allow-Credentials: true`؟

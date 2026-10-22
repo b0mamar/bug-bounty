@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/reference/README|📁 reference]]
+
+---
+
 ## الدليل الشامل لصيد ثغرات تسريب Session ID والتوكنات في الأماكن غير المتوقعة (Miscellaneous Bugs) خطوة بخطوة
 
 بعد رحلتنا مع انتهاء الجلسة، نصل إلى ثغرات متفرقة لكنها خطيرة. هذه الثغرات تحدث عندما يظهر Session ID أو التوكنات في أماكن لا يجب أن تظهر فيها أبداً. سأشرح كل نوع بالتفصيل مع خطوات عملية في Burp Suite.

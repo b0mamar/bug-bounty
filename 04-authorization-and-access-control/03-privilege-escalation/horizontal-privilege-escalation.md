@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[04-authorization-and-access-control/README|🛡️ التحكم بالوصول والصلاحيات]] / [[04-authorization-and-access-control/03-privilege-escalation/README|📁 03-privilege-escalation]]
+
+---
+
 # ↔️ تصعيد الصلاحيات الأفقي (Horizontal Privilege Escalation)
 
 > **المرحلة**: 04 - التحكم بالوصول والصلاحيات | **الخطورة**: Medium / High | **متوسط المكافأة**: $750 - $2,500

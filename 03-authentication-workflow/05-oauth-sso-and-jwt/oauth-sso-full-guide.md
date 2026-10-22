@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/05-oauth-sso-and-jwt/README|📁 05-oauth-sso-and-jwt]]
+
+---
+
 ## الدليل العملي لصيد ثغرات OAuth و SSO خطوة بخطوة
 
 بعد رحلتنا مع 2FA، نصل إلى ثغرات OAuth و SSO. هذه الثغرات غالباً ما تكون الأعلى مكافأة لأنها تتحكم في عملية المصادقة بالكامل. تخيل أنك تمكنت من اختراق SSO الخاص بشركة بأكملها! سأشرح كل ثغرة بطلبات حقيقية وخطوات عملية.

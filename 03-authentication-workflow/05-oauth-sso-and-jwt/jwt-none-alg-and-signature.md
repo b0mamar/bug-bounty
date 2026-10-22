@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/05-oauth-sso-and-jwt/README|📁 05-oauth-sso-and-jwt]]
+
+---
+
 # 🪪 ثغرات خوارزمية none وتجريد توقيع JWT (JWT None Alg & Signature Stripping)
 
 > **المرحلة**: 03.5 | **الخطورة**: Critical | **متوسط المكافأة**: $2,000 - $6,500

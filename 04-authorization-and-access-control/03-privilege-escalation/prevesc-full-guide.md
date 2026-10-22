@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[04-authorization-and-access-control/README|🛡️ التحكم بالوصول والصلاحيات]] / [[04-authorization-and-access-control/03-privilege-escalation/README|📁 03-privilege-escalation]]
+
+---
+
 ## السيناريوهات العملية الكاملة لثغرات تصعيد الصلاحيات (Privilege Escalation)
 
 بعد أن أتقنت ثغرات منطق الأعمال، حان وقت التعمق في ثغرات تصعيد الصلاحيات. هذه الثغرات غالباً ما تكون **حرجة (Critical)** لأنها تسمح للمستخدم العادي بأن يصبح مسؤولاً أو الوصول لبيانات مستخدمين آخرين.

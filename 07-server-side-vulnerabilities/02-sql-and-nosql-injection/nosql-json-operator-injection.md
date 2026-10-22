@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[07-server-side-vulnerabilities/README|🖥️ ثغرات جانب الخادم]] / [[07-server-side-vulnerabilities/02-sql-and-nosql-injection/README|📁 02-sql-and-nosql-injection]]
+
+---
+
 # 🍃 حقن قواعد NoSQL ومشغلات JSON في MongoDB (NoSQL Injection)
 
 > **المرحلة**: 07.2 | **الخطورة**: High / Critical | **متوسط المكافأة**: $1,500 - $6,000

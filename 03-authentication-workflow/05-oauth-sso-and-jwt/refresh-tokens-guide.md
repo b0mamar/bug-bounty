@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/05-oauth-sso-and-jwt/README|📁 05-oauth-sso-and-jwt]]
+
+---
+
 ## الدليل العملي لصيد ثغرات Refresh Tokens خطوة بخطوة
 
 Refresh tokens هي المفتاح الذهبي للهاكرز. إذا كان Access Token يمنح وصولاً مؤقتاً (15-60 دقيقة)، فإن Refresh Token يسمح بتجديد هذا الوصول إلى الأبد. هذه الثغرات غالباً ما تكون حرجة لأنها تسمح بالبقاء في حساب الضحية حتى بعد تغيير كلمة المرور!

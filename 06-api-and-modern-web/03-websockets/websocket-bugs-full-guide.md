@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[06-api-and-modern-web/README|🚀 واجهات API والويب الحديث]] / [[06-api-and-modern-web/03-websockets/README|📁 03-websockets]]
+
+---
+
 ## شرح WebSockets: دليل كامل للمبتدئين حتى الاحتراف
 
 قبل أن نشرع في استكشاف ثغرات WebSockets، يجب أن تفهم ما هي WebSockets بالضبط. هذا الفصل سيشرح لك المفهوم من الصفر حتى تتمكن من فهم الثغرات بعمق.

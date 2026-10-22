@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[07-server-side-vulnerabilities/README|🖥️ ثغرات جانب الخادم]] / [[07-server-side-vulnerabilities/02-sql-and-nosql-injection/README|📁 02-sql-and-nosql-injection]]
+
+---
+
 # 📊 الحقن المباشر والقائم على الأخطاء (Union & Error-Based SQLi)
 
 > **المرحلة**: 07.2 | **الخطورة**: Critical | **متوسط المكافأة**: $2,500 - $10,000

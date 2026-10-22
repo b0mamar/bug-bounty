@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[07-server-side-vulnerabilities/README|🖥️ ثغرات جانب الخادم]] / [[07-server-side-vulnerabilities/03-file-upload-and-traversal/README|📁 03-file-upload-and-traversal]]
+
+---
+
 # 📂 تخطي المسارات وتضمين الملفات المحلية (Path Traversal & LFI)
 
 > **المرحلة**: 07.3 | **الخطورة**: High / Critical | **متوسط المكافأة**: $1,500 - $6,000

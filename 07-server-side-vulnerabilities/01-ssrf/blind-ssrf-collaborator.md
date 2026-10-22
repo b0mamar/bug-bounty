@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[07-server-side-vulnerabilities/README|🖥️ ثغرات جانب الخادم]] / [[07-server-side-vulnerabilities/01-ssrf/README|📁 01-ssrf]]
+
+---
+
 # 👁️ كشف واستغلال الـ Blind SSRF (Out-of-Band SSRF)
 
 > **المرحلة**: 07.1 | **الخطورة**: Medium / High | **متوسط المكافأة**: $1,000 - $5,000

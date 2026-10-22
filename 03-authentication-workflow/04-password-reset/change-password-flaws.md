@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/04-password-reset/README|📁 04-password-reset]]
+
+---
+
 # 🛡️ ثغرات شاشة تغيير كلمة السر (Change Password Vulnerabilities)
 
 > **المرحلة**: 03.4 | **الخطورة**: High | **متوسط المكافأة**: $1,000 - $3,500

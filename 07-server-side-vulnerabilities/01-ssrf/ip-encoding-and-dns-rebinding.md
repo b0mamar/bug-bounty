@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[07-server-side-vulnerabilities/README|🖥️ ثغرات جانب الخادم]] / [[07-server-side-vulnerabilities/01-ssrf/README|📁 01-ssrf]]
+
+---
+
 # 🛡️ تجاوز فلاتر SSRF وتشفير الـ IP و DNS Rebinding
 
 > **المرحلة**: 07.1 | **الخطورة**: High / Critical | **متوسط المكافأة**: $2,000 - $8,000

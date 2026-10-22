@@ -7,6 +7,6 @@
 ---
 
 ## 📑 محتويات هذا المسار
-- [نماذج كتابة التقارير الجاهزة لمنصات HackerOne و Bugcrowd](01-hackerone-bugcrowd-templates.md)
-- [دليل حساب درجات الخطورة CVSS v3.1 والتفاوض على المكافأة](02-cvss-scoring-and-severity-guide.md)
-- [القالب الموحد لإضافة ثغرة جديدة في المستودع](03-new-bug-template.md)
+- [[09-reporting-and-templates/01-hackerone-bugcrowd-templates|نماذج كتابة التقارير الجاهزة لمنصات HackerOne و Bugcrowd]]
+- [[09-reporting-and-templates/02-cvss-scoring-and-severity-guide|دليل حساب درجات الخطورة CVSS v3.1 والتفاوض على المكافأة]]
+- [[09-reporting-and-templates/03-new-bug-template|القالب الموحد لإضافة ثغرة جديدة في المستودع]]

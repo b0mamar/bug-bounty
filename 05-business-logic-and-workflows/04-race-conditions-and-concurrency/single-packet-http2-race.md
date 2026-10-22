@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[05-business-logic-and-workflows/README|🧠 منطق الأعمال]] / [[05-business-logic-and-workflows/04-race-conditions-and-concurrency/README|📁 04-race-conditions-and-concurrency]]
+
+---
+
 # 🚀 هجوم الحزمة الواحدة المتزامن (HTTP/2 Single-Packet Attack)
 
 > **المرحلة**: 05.4 | **الخطورة**: High / Critical | **متوسط المكافأة**: $2,000 - $8,000

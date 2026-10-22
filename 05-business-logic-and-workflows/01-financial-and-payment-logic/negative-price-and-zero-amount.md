@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[05-business-logic-and-workflows/README|🧠 منطق الأعمال]] / [[05-business-logic-and-workflows/01-financial-and-payment-logic/README|📁 01-financial-and-payment-logic]]
+
+---
+
 # 🏷️ التلاعب بالسعر، السعر السالب، والمبلغ الصفري (Price & Quantity Tampering)
 
 > **المرحلة**: 05.1 | **الخطورة**: Critical | **متوسط المكافأة**: $2,000 - $8,000

@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[02-edge-and-infrastructure/README|🌐 البنية التحتية والبروكسي]]
+
+---
+
 # 🧪 02 - تسميم الكاش (Web Cache Poisoning)
 
 > **المرحلة**: 02.2 | **الخطورة**: High / Critical | **متوسط المكافأة**: \$2,000 - \$7,500

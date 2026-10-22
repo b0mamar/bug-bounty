@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[04-authorization-and-access-control/README|🛡️ التحكم بالوصول والصلاحيات]] / [[04-authorization-and-access-control/01-idor-and-bola/README|📁 01-idor-and-bola]]
+
+---
+
 # 🔀 التلاعب بطرق HTTP وتلويث المعاملات (Method Swapping & Parameter Pollution)
 
 > **المرحلة**: 04.1 | **الخطورة**: High | **متوسط المكافأة**: $1,000 - $3,500

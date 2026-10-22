@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/01-registration/README|📁 01-registration]]
+
+---
+
 # 👥 خدع الحسابات المكررة والاصطدام (Duplicate & Collision Registration)
 
 > **المرحلة**: 03.1 | **الخطورة**: Medium / High | **متوسط المكافأة**: $750 - $2,500

@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/03-two-factor-auth/README|📁 03-two-factor-auth]]
+
+---
+
 # 🚪 تجاوز 2FA بالانتقال المباشر للروابط (Direct Navigation & State Removal)
 
 > **المرحلة**: 03.3 | **الخطورة**: High / Critical | **متوسط المكافأة**: $1,500 - $5,000

@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[05-business-logic-and-workflows/README|🧠 منطق الأعمال]] / [[05-business-logic-and-workflows/02-workflow-and-state-machine/README|📁 02-workflow-and-state-machine]]
+
+---
+
 # ⏭️ تخطي خطوات الدفع والشراء متعدد المراحل (Step Skipping)
 
 > **المرحلة**: 05.2 | **الخطورة**: Critical | **متوسط المكافأة**: $2,000 - $7,000

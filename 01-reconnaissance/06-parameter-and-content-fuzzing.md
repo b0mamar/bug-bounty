@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[01-reconnaissance/README|🔭 الاستطلاع]]
+
+---
+
 # 🎯 06 - استخراج وتخمين الباراميترات المخفية (Parameter & Content Fuzzing)
 
 > **المرحلة**: 01.6 | **الهدف**: إيجاد الباراميترات غير الموثقة في الطلبات (والتي غالباً ما تؤدي إلى SSRF, IDOR, Mass Assignment, أو SQLi).

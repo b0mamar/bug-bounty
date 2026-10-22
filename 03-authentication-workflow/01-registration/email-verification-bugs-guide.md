@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/01-registration/README|📁 01-registration]]
+
+---
+
 ## الدليل العملي لصيد ثغرات التحقق من البريد الإلكتروني (Email Verification Bugs) خطوة بخطوة
 
 بعد رحلتنا مع OAuth و SSO، نصل إلى ثغرات التحقق من البريد الإلكتروني. هذه الثغرات غالباً ما تكون بوابة للاستيلاء على الحسابات (Account Takeover) لأن التحقق من البريد هو أساس استعادة كلمة المرور والعديد من العمليات الحساسة. سأشرح كل ثغرة بطلبات حقيقية وخطوات عملية.

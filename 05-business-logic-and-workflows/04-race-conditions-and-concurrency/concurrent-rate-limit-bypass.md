@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[05-business-logic-and-workflows/README|🧠 منطق الأعمال]] / [[05-business-logic-and-workflows/04-race-conditions-and-concurrency/README|📁 04-race-conditions-and-concurrency]]
+
+---
+
 # ⏱️ تجاوز حدود المعدل بالتنفيذ المتوازي (Concurrent Rate Limit Bypass)
 
 > **المرحلة**: 05.4 | **الخطورة**: Medium / High | **متوسط المكافأة**: $1,000 - $3,000

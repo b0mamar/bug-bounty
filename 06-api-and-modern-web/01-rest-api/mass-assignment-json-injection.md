@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[06-api-and-modern-web/README|🚀 واجهات API والويب الحديث]] / [[06-api-and-modern-web/01-rest-api/README|📁 01-rest-api]]
+
+---
+
 # 📦 حقن المعاملات والخصائص في JSON (Mass Assignment)
 
 > **المرحلة**: 06.1 | **الخطورة**: High / Critical | **متوسط المكافأة**: $1,500 - $5,000

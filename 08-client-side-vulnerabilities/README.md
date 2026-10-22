@@ -17,18 +17,18 @@ flowchart TD
 
 ## 📑 محتويات هذا المسار
 
-### 1. [01-xss/](01-xss/) (Cross-Site Scripting)
-- [منهجية اكتشاف XSS المنعكس (Reflected XSS)](01-xss/reflected-xss-methodology.md)
-- [منهجية اكتشاف XSS المخزن (Stored XSS)](01-xss/stored-xss-methodology.md)
-- [ثغرات DOM XSS ومصادر الإدخال ومصبات التنفيذ (Sources & Sinks)](01-xss/dom-xss-sources-and-sinks.md)
-- [تجاوز الجدران النارية وفلاتر WAF وأقوى الحمولات](01-xss/waf-bypass-and-payloads.md)
-- 📖 [الدليل الشامل الكامل لثغرات XSS (967 سطراً)](01-xss/xss-full-guide.md)
-- 📖 [ترسانة حمولات XSS الشاملة وتجاوزات WAF (1,036 سطراً)](01-xss/xss-payloads-full.md)
+### 1. [[08-client-side-vulnerabilities/01-xss/README|01-xss/]] (Cross-Site Scripting)
+- [[08-client-side-vulnerabilities/01-xss/reflected-xss-methodology|منهجية اكتشاف XSS المنعكس (Reflected XSS)]]
+- [[08-client-side-vulnerabilities/01-xss/stored-xss-methodology|منهجية اكتشاف XSS المخزن (Stored XSS)]]
+- [[08-client-side-vulnerabilities/01-xss/dom-xss-sources-and-sinks|ثغرات DOM XSS ومصادر الإدخال ومصبات التنفيذ (Sources & Sinks)]]
+- [[08-client-side-vulnerabilities/01-xss/waf-bypass-and-payloads|تجاوز الجدران النارية وفلاتر WAF وأقوى الحمولات]]
+- 📖 [[08-client-side-vulnerabilities/01-xss/xss-full-guide|الدليل الشامل الكامل لثغرات XSS (967 سطراً)]]
+- 📖 [[08-client-side-vulnerabilities/01-xss/xss-payloads-full|ترسانة حمولات XSS الشاملة وتجاوزات WAF (1,036 سطراً)]]
 
-### 2. [02-csrf-and-cors/](02-csrf-and-cors/) (CSRF & CORS)
-- [تجاوز قيود SameSite وهجمات CSRF الحديثة](02-csrf-and-cors/samesite-and-csrf-bypasses.md)
-- [استغلال إعدادات CORS الخاطئة وسرقة البيانات](02-csrf-and-cors/cors-null-and-subdomain-exploits.md)
+### 2. [[08-client-side-vulnerabilities/02-csrf-and-cors/README|02-csrf-and-cors/]] (CSRF & CORS)
+- [[08-client-side-vulnerabilities/02-csrf-and-cors/samesite-and-csrf-bypasses|تجاوز قيود SameSite وهجمات CSRF الحديثة]]
+- [[08-client-side-vulnerabilities/02-csrf-and-cors/cors-null-and-subdomain-exploits|استغلال إعدادات CORS الخاطئة وسرقة البيانات]]
 
-### 3. [03-open-redirect-and-clickjacking/](03-open-redirect-and-clickjacking/) (Open Redirect & UI Redressing)
-- [ثغرات إعادة التوجيه المفتوح ودمجها لسرقة توكنات OAuth](03-open-redirect-and-clickjacking/open-redirect-oauth-stealing.md)
-- [اختطاف النقرات (Clickjacking) وكتابة صفحة الـ PoC](03-open-redirect-and-clickjacking/clickjacking-poc-framing.md)
+### 3. [[08-client-side-vulnerabilities/03-open-redirect-and-clickjacking/README|03-open-redirect-and-clickjacking/]] (Open Redirect & UI Redressing)
+- [[08-client-side-vulnerabilities/03-open-redirect-and-clickjacking/open-redirect-oauth-stealing|ثغرات إعادة التوجيه المفتوح ودمجها لسرقة توكنات OAuth]]
+- [[08-client-side-vulnerabilities/03-open-redirect-and-clickjacking/clickjacking-poc-framing|اختطاف النقرات (Clickjacking) وكتابة صفحة الـ PoC]]

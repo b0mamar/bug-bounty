@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[06-api-and-modern-web/README|🚀 واجهات API والويب الحديث]] / [[06-api-and-modern-web/02-graphql/README|📁 02-graphql]]
+
+---
+
 # ⚡ هجمات التجميع وتجاوز الصلاحيات في GraphQL (Batching Attacks)
 
 > **المرحلة**: 06.2 | **الخطورة**: High | **متوسط المكافأة**: $1,000 - $3,500

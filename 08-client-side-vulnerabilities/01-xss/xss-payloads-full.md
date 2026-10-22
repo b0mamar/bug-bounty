@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[08-client-side-vulnerabilities/README|💻 ثغرات جانب العميل]] / [[08-client-side-vulnerabilities/01-xss/README|📁 01-xss]]
+
+---
+
 # 🔥 **XSS Payloads Mega List - القائمة المتقدمة الشاملة**
 
 ## 📌 **ملاحظة مهمة:** 

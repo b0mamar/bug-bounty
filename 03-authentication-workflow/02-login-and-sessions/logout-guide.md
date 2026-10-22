@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/02-login-and-sessions/README|📁 02-login-and-sessions]]
+
+---
+
 ## الدليل العملي لصيد ثغرات تسجيل الخروج (Logout Bugs) خطوة بخطوة
 
 بعد رحلتنا مع Refresh Tokens، نصل إلى ثغرات تسجيل الخروج. قد تبدو بسيطة، لكنها خطيرة جداً لأنها تسمح للمهاجم الذي سرق جلسة بالبقاء في حساب الضحية حتى بعد تسجيل الخروج أو تغيير كلمة المرور. سأشرح كل ثغرة بطلبات حقيقية وخطوات عملية.

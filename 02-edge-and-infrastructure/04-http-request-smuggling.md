@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[02-edge-and-infrastructure/README|🌐 البنية التحتية والبروكسي]]
+
+---
+
 # 📦 04 - تهريب طلبات HTTP (HTTP Request Smuggling)
 
 > **المرحلة**: 02.4 | **الخطورة**: Critical | **متوسط المكافأة**: \$4,000 - \$15,000

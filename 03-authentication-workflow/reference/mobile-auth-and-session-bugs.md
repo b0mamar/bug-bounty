@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/reference/README|📁 reference]]
+
+---
+
 ## الدليل الشامل لصيد ثغرات جلسات تطبيقات الموبايل (Mobile Apps Sessions Bugs) خطوة بخطوة في Burp Suite
 
 بعد رحلتنا مع WebSockets، نصل إلى عالم تطبيقات الموبايل. هذه الثغرات مختلفة لأنها لا تعتمد على المتصفح، بل على **نظام التشغيل (Android/iOS)** وكيفية تخزين التطبيقات للبيانات محلياً. سأشرح كل نوع بالتفصيل مع خطوات عملية.

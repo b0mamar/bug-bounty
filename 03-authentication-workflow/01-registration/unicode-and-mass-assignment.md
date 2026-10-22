@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/01-registration/README|📁 01-registration]]
+
+---
+
 # 🌐 هجمات اليونيكود والتسجيل بحقول إضافية (Unicode & Mass Assignment)
 
 > **المرحلة**: 03.1 | **الخطورة**: High | **متوسط المكافأة**: $1,000 - $3,500

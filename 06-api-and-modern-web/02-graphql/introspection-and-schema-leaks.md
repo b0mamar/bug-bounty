@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[06-api-and-modern-web/README|🚀 واجهات API والويب الحديث]] / [[06-api-and-modern-web/02-graphql/README|📁 02-graphql]]
+
+---
+
 # 🗺️ استخراج مخطط الـ GraphQL بالكامل (GraphQL Introspection Leak)
 
 > **المرحلة**: 06.2 | **الخطورة**: Medium / Information | **متوسط المكافأة**: $500 - $1,500

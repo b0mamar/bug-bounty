@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/02-login-and-sessions/README|📁 02-login-and-sessions]]
+
+---
+
 ## الدليل الشامل لصيد ثغرات انتهاء الجلسة (Session Timeout Bugs) خطوة بخطوة
 
 ثغرات انتهاء الجلسة (Session Timeout) من الثغرات التي تبدو بسيطة لكنها تحمل مخاطر كبيرة. تخيل أن موظفاً يستخدم جهازاً عاماً في مقهى، ثم يغادر دون تسجيل الخروج. إذا كانت الجلسة لا تنتهي أبداً، أي شخص يجلس بعده يمكنه الدخول إلى حسابه بكل بساطة! سأشرح كل نوع بالتفصيل مع خطوات عملية مستندة إلى منهجية PortSwigger و OWASP .

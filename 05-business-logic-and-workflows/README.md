@@ -20,28 +20,28 @@ flowchart TD
 
 ## 📑 محتويات هذا المسار
 
-### 1. [01-financial-and-payment-logic/](01-financial-and-payment-logic/) (التلاعب المالي والأسعار)
-- [التلاعب بالسعر، السعر السالب، والمبلغ الصفري](01-financial-and-payment-logic/negative-price-and-zero-amount.md)
-- [اختلاف العملات وكسور التقريب](01-financial-and-payment-logic/currency-mismatch-and-rounding.md)
-- [ثغرات استرداد الأموال وتضخيم الرصيد](01-financial-and-payment-logic/refund-and-balance-abuse.md)
+### 1. [[05-business-logic-and-workflows/01-financial-and-payment-logic/README|01-financial-and-payment-logic/]] (التلاعب المالي والأسعار)
+- [[05-business-logic-and-workflows/01-financial-and-payment-logic/negative-price-and-zero-amount|التلاعب بالسعر، السعر السالب، والمبلغ الصفري]]
+- [[05-business-logic-and-workflows/01-financial-and-payment-logic/currency-mismatch-and-rounding|اختلاف العملات وكسور التقريب]]
+- [[05-business-logic-and-workflows/01-financial-and-payment-logic/refund-and-balance-abuse|ثغرات استرداد الأموال وتضخيم الرصيد]]
 
-### 2. [02-workflow-and-state-machine/](02-workflow-and-state-machine/) (تخطي المراحل وحالات الطلبات)
-- [تخطي خطوات الدفع والشراء متعدد المراحل](02-workflow-and-state-machine/multi-step-checkout-skipping.md)
-- [التلاعب بحالة الطلب والملف الشخصي](02-workflow-and-state-machine/order-status-parameter-tampering.md)
-- [إعادة تنفيذ العمليات وثغرات التراجع](02-workflow-and-state-machine/action-replay-and-undo-flaws.md)
+### 2. [[05-business-logic-and-workflows/02-workflow-and-state-machine/README|02-workflow-and-state-machine/]] (تخطي المراحل وحالات الطلبات)
+- [[05-business-logic-and-workflows/02-workflow-and-state-machine/multi-step-checkout-skipping|تخطي خطوات الدفع والشراء متعدد المراحل]]
+- [[05-business-logic-and-workflows/02-workflow-and-state-machine/order-status-parameter-tampering|التلاعب بحالة الطلب والملف الشخصي]]
+- [[05-business-logic-and-workflows/02-workflow-and-state-machine/action-replay-and-undo-flaws|إعادة تنفيذ العمليات وثغرات التراجع]]
 
-### 3. [03-coupons-referrals-and-rewards/](03-coupons-referrals-and-rewards/) (الكوبونات والمكافآت)
-- [إعادة استخدام وتطبيق الكوبون عدة مرات](03-coupons-referrals-and-rewards/coupon-reapplication-and-stacking.md)
-- [الإحالة الذاتية وتوليد نقاط لا نهائية](03-coupons-referrals-and-rewards/self-referral-and-infinite-points.md)
-- [تجاوز حدود برامج الولاء والاشتراكات](03-coupons-referrals-and-rewards/loyalty-reward-limit-bypass.md)
+### 3. [[05-business-logic-and-workflows/03-coupons-referrals-and-rewards/README|03-coupons-referrals-and-rewards/]] (الكوبونات والمكافآت)
+- [[05-business-logic-and-workflows/03-coupons-referrals-and-rewards/coupon-reapplication-and-stacking|إعادة استخدام وتطبيق الكوبون عدة مرات]]
+- [[05-business-logic-and-workflows/03-coupons-referrals-and-rewards/self-referral-and-infinite-points|الإحالة الذاتية وتوليد نقاط لا نهائية]]
+- [[05-business-logic-and-workflows/03-coupons-referrals-and-rewards/loyalty-reward-limit-bypass|تجاوز حدود برامج الولاء والاشتراكات]]
 
-### 4. [04-race-conditions-and-concurrency/](04-race-conditions-and-concurrency/) (سباق التزامن)
-- [هجوم الحزمة الواحدة HTTP/2 Single-Packet Attack](04-race-conditions-and-concurrency/single-packet-http2-race.md)
-- [الصرف المزدوج للكوبونات وبطاقات الهدايا](04-race-conditions-and-concurrency/coupon-giftcard-double-spend.md)
-- [تجاوز حدود المعدل بالتنفيذ المتوازي](04-race-conditions-and-concurrency/concurrent-rate-limit-bypass.md)
+### 4. [[05-business-logic-and-workflows/04-race-conditions-and-concurrency/README|04-race-conditions-and-concurrency/]] (سباق التزامن)
+- [[05-business-logic-and-workflows/04-race-conditions-and-concurrency/single-packet-http2-race|هجوم الحزمة الواحدة HTTP/2 Single-Packet Attack]]
+- [[05-business-logic-and-workflows/04-race-conditions-and-concurrency/coupon-giftcard-double-spend|الصرف المزدوج للكوبونات وبطاقات الهدايا]]
+- [[05-business-logic-and-workflows/04-race-conditions-and-concurrency/concurrent-rate-limit-bypass|تجاوز حدود المعدل بالتنفيذ المتوازي]]
 
-### 5. [reference/](reference/) (المراجع الكاملة والدراسات التفصيلية)
-- 📖 [الدليل الشامل لفحص حالات الطلبات والميزات المتقدمة (1,137 سطراً)](reference/status-checks-full-guide.md)
-- 📖 [الدليل الشامل للتلاعب بالأسعار والفلاتر (973 سطراً)](reference/price-bugs-full-guide.md)
-- 📖 [سيناريوهات منطق الأعمال المتقدمة للمواقع التعليمية والملفات (718 سطراً)](reference/other-cases-full-guide.md)
-- 📖 [القائمة الشاملة لكل ما يمكنك اختباره في منطق الأعمال](reference/what-you-need-to-check.md)
+### 5. [[05-business-logic-and-workflows/reference/README|reference/]] (المراجع الكاملة والدراسات التفصيلية)
+- 📖 [[05-business-logic-and-workflows/reference/status-checks-full-guide|الدليل الشامل لفحص حالات الطلبات والميزات المتقدمة (1,137 سطراً)]]
+- 📖 [[05-business-logic-and-workflows/reference/price-bugs-full-guide|الدليل الشامل للتلاعب بالأسعار والفلاتر (973 سطراً)]]
+- 📖 [[05-business-logic-and-workflows/reference/other-cases-full-guide|سيناريوهات منطق الأعمال المتقدمة للمواقع التعليمية والملفات (718 سطراً)]]
+- 📖 [[05-business-logic-and-workflows/reference/what-you-need-to-check|القائمة الشاملة لكل ما يمكنك اختباره في منطق الأعمال]]

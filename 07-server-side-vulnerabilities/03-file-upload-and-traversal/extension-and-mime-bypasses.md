@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[07-server-side-vulnerabilities/README|🖥️ ثغرات جانب الخادم]] / [[07-server-side-vulnerabilities/03-file-upload-and-traversal/README|📁 03-file-upload-and-traversal]]
+
+---
+
 # 🗂️ تجاوز فلاتر الامتدادات ونوع المحتوى (File Upload Bypasses)
 
 > **المرحلة**: 07.3 | **الخطورة**: Critical | **متوسط المكافأة**: $2,500 - $10,000

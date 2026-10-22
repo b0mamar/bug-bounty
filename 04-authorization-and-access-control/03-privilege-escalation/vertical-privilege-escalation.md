@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[04-authorization-and-access-control/README|🛡️ التحكم بالوصول والصلاحيات]] / [[04-authorization-and-access-control/03-privilege-escalation/README|📁 03-privilege-escalation]]
+
+---
+
 # 🚀 تصعيد الصلاحيات الرأسي (Vertical Privilege Escalation)
 
 > **المرحلة**: 04 - التحكم بالوصول والصلاحيات | **الخطورة**: High / Critical | **متوسط المكافأة**: $1,500 - $5,000

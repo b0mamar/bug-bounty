@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[06-api-and-modern-web/README|🚀 واجهات API والويب الحديث]] / [[06-api-and-modern-web/reference/README|📁 reference]]
+
+---
+
 تمام — اختيارك تبدأ بـ **BOLA** خطوة ذكية جدًا في رحلة الـ Bug Bounty، لأنّها من أكثر ثغرات الـ API شيوعًا وخطورة.
 
 سأبني لك الفهم بشكل تدريجي عملي:

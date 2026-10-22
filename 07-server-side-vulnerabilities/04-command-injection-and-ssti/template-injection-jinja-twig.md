@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[07-server-side-vulnerabilities/README|🖥️ ثغرات جانب الخادم]] / [[07-server-side-vulnerabilities/04-command-injection-and-ssti/README|📁 04-command-injection-and-ssti]]
+
+---
+
 # 🧬 حقن محركات القوالب والوصول لـ RCE (SSTI)
 
 > **المرحلة**: 07.4 | **الخطورة**: Critical | **متوسط المكافأة**: $2,500 - $10,000

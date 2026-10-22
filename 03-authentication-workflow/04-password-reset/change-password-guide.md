@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/04-password-reset/README|📁 04-password-reset]]
+
+---
+
 ## الدليل العملي لصيد ثغرات تغيير كلمة المرور (Change Password Bugs) خطوة بخطوة
 
 ثغرات تغيير كلمة المرور من أخطر الثغرات لأنها تؤدي مباشرة إلى **الاستيلاء الكامل على الحساب (Account Takeover)**. سأشرح كل ثغرة بطلبات حقيقية وخطوات عملية مستندة إلى تقارير حقيقية من برامج Bug Bounty.

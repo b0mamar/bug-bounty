@@ -19,25 +19,25 @@ flowchart LR
 
 ## 📑 محتويات هذا المسار
 
-### 1. [01-rest-api/](01-rest-api/) (واجهات REST وحقن البيانات)
-- [المسارات المخفية وتغيير الإصدارات (/v1 vs /v2)](01-rest-api/hidden-routes-and-versioning.md)
-- [حقن المعاملات والخصائص (Mass Assignment)](01-rest-api/mass-assignment-json-injection.md)
-- [كشف البيانات الزائدة في الاستجابات (Excessive Data Exposure)](01-rest-api/excessive-data-exposure.md)
-- [هجوم BOPLA المتكامل (الدمج بين حقن المعاملات وكشف البيانات)](01-rest-api/bopla-combined-testing.md)
-- 📖 [الدليل الشامل الكامل لثغرات Mass Assignment و Data Exposure (569 سطراً)](01-rest-api/mass-assignment-full-guide.md)
-- 📖 [ثغرات جلسات الـ API وإدارتها (472 سطراً)](01-rest-api/api-session-bugs.md)
+### 1. [[06-api-and-modern-web/01-rest-api/README|01-rest-api/]] (واجهات REST وحقن البيانات)
+- [[06-api-and-modern-web/01-rest-api/hidden-routes-and-versioning|المسارات المخفية وتغيير الإصدارات (/v1 vs /v2)]]
+- [[06-api-and-modern-web/01-rest-api/mass-assignment-json-injection|حقن المعاملات والخصائص (Mass Assignment)]]
+- [[06-api-and-modern-web/01-rest-api/excessive-data-exposure|كشف البيانات الزائدة في الاستجابات (Excessive Data Exposure)]]
+- [[06-api-and-modern-web/01-rest-api/bopla-combined-testing|هجوم BOPLA المتكامل (الدمج بين حقن المعاملات وكشف البيانات)]]
+- 📖 [[06-api-and-modern-web/01-rest-api/mass-assignment-full-guide|الدليل الشامل الكامل لثغرات Mass Assignment و Data Exposure (569 سطراً)]]
+- 📖 [[06-api-and-modern-web/01-rest-api/api-session-bugs|ثغرات جلسات الـ API وإدارتها (472 سطراً)]]
 
-### 2. [02-graphql/](02-graphql/) (أمان واستغلال GraphQL)
-- [استخراج مخطط الـ GraphQL بالكامل (Introspection Query Leaks)](02-graphql/introspection-and-schema-leaks.md)
-- [هجمات التجميع وتجاوز الصلاحيات (Batching Attacks)](02-graphql/batch-queries-auth-bypass.md)
-- [حجب الخدمة بالاستعلامات المتداخلة (Circular Nested Query DoS)](02-graphql/nested-query-dos.md)
+### 2. [[06-api-and-modern-web/02-graphql/README|02-graphql/]] (أمان واستغلال GraphQL)
+- [[06-api-and-modern-web/02-graphql/introspection-and-schema-leaks|استخراج مخطط الـ GraphQL بالكامل (Introspection Query Leaks)]]
+- [[06-api-and-modern-web/02-graphql/batch-queries-auth-bypass|هجمات التجميع وتجاوز الصلاحيات (Batching Attacks)]]
+- [[06-api-and-modern-web/02-graphql/nested-query-dos|حجب الخدمة بالاستعلامات المتداخلة (Circular Nested Query DoS)]]
 
-### 3. [03-websockets/](03-websockets/) (أمان قنوات الويب سوكيت)
-- [اختطاف جلسات الويب سوكيت عبر المواقع (CSWSH)](03-websockets/cross-site-websocket-hijacking.md)
-- [حقن الإطارات غير المصرح بها (Unauthenticated Frames Injection)](03-websockets/unauthenticated-frames-and-injection.md)
-- 📖 [دليل ثغرات الويب سوكيت الكامل (247 سطراً)](03-websockets/websocket-bugs-full-guide.md)
+### 3. [[06-api-and-modern-web/03-websockets/README|03-websockets/]] (أمان قنوات الويب سوكيت)
+- [[06-api-and-modern-web/03-websockets/cross-site-websocket-hijacking|اختطاف جلسات الويب سوكيت عبر المواقع (CSWSH)]]
+- [[06-api-and-modern-web/03-websockets/unauthenticated-frames-and-injection|حقن الإطارات غير المصرح بها (Unauthenticated Frames Injection)]]
+- 📖 [[06-api-and-modern-web/03-websockets/websocket-bugs-full-guide|دليل ثغرات الويب سوكيت الكامل (247 سطراً)]]
 
-### 4. [reference/](reference/) (شروحات المحادثات التأسيسية)
-- [شرح تأسيس BOLA وطلبات HTTP (553 سطراً)](reference/chat-bola.md)
-- [شرح تأسيس BFLA والصلاحيات الوظيفية (447 سطراً)](reference/chat-bfla.md)
-- [شرح تأسيس Mass Assignment وطريقة التفكير (396 سطراً)](reference/chat-mass-assignment.md)
+### 4. [[06-api-and-modern-web/reference/README|reference/]] (شروحات المحادثات التأسيسية)
+- [[06-api-and-modern-web/reference/chat-bola|شرح تأسيس BOLA وطلبات HTTP (553 سطراً)]]
+- [[06-api-and-modern-web/reference/chat-bfla|شرح تأسيس BFLA والصلاحيات الوظيفية (447 سطراً)]]
+- [[06-api-and-modern-web/reference/chat-mass-assignment|شرح تأسيس Mass Assignment وطريقة التفكير (396 سطراً)]]

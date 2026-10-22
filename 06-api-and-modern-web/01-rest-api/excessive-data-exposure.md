@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[06-api-and-modern-web/README|🚀 واجهات API والويب الحديث]] / [[06-api-and-modern-web/01-rest-api/README|📁 01-rest-api]]
+
+---
+
 # 👁️ كشف البيانات الزائدة في الاستجابات (Excessive Data Exposure)
 
 > **المرحلة**: 06.1 | **الخطورة**: Medium / High | **متوسط المكافأة**: $500 - $2,500

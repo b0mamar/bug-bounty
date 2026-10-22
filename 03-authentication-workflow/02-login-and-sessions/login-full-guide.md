@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/02-login-and-sessions/README|📁 02-login-and-sessions]]
+
+---
+
 ## الدليل العملي لصيد ثغرات تسجيل الدخول (Login Bugs) خطوة بخطوة
 
 ننتقل الآن إلى ثغرات تسجيل الدخول، وهي غالباً ما تكون الأعلى مكافأة لأنها تتحكم في نقطة الدخول الرئيسية للتطبيق. هذه الثغرات قد تسمح للمهاجم باختراق أي حساب، حتى المسؤولين.

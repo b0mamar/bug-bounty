@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[01-reconnaissance/README|🔭 الاستطلاع]]
+
+---
+
 # 🧭 خارطة ربط مخرجات الاستطلاع بالأقسام التسعة (Recon-to-Modules Attack Matrix)
 
 > **الهدف**: دليلك المباشر الذي يجيب عن السؤال الحاسم:  
@@ -9,23 +13,23 @@
 
 | ملف المخرجات من الاستطلاع | ماذا يحتوي الملف؟ | القسم والملف المستهدف في المستودع | ما نوع الهجوم الذي تبدأ به في Burp؟ |
 |---|---|---|---|
-| `idor_targets.txt` | روابط تحتوي على أرقام ومعرفات (`/user/102`, `?order_id=`) | [04. BOLA & IDOR](../04-authorization-and-access-control/01-idor-and-bola/path-and-numeric-id-tampering.md) | استبدال رقم الـ ID برقم مستخدم آخر (مستخدم B) |
-| `api_endpoints.txt` | مسارات الـ REST (`/api/v1/`, `/internal/`, Swagger) | [06. REST API & Mass Assignment](../06-api-and-modern-web/01-rest-api/mass-assignment-json-injection.md) | إضافة حقول إدارية في JSON (`"role":"admin"`, `"is_verified":true`) |
-| `graphql_endpoints.txt` | روابط `/graphql` أو `/api/graphql` | [06. GraphQL Introspection](../06-api-and-modern-web/02-graphql/introspection-and-schema-leaks.md) | إرسال استعلام Introspection وسحب كود قاعدة البيانات كاملاً |
-| `auth_urls.txt` | صفحات الدخول والتسجيل ونسيت كلمة السر | [03. ثغرات التسجيل](../03-authentication-workflow/01-registration/role-parameter-tampering.md) و [تجاوز 2FA](../03-authentication-workflow/03-two-factor-auth/2fa-response-status-manipulation.md) | تلاعب معاملات التسجيل، وتعديل استجابة OTP إلى `200 OK` |
-| `reset_pass_urls.txt` | روابط `/forgot-password`, `/reset-password` | [03. تسميم استعادة كلمة السر](../03-authentication-workflow/04-password-reset/host-header-poisoning-reset.md) | إضافة `X-Forwarded-Host` لسرقة رابط التعيين عبر Collaborator |
-| `ssrf_params.txt` | معاملات تقبل روابط (`url=`, `pdf=`, `feed=`, `image=`) | [07. ثغرات SSRF والميتاداتا](../07-server-side-vulnerabilities/01-ssrf/cloud-metadata-169-254.md) | حقن رابط السحابة `http://169.254.169.254/latest/meta-data/` |
-| `file_params.txt` | معاملات مسارات ملفات (`file=`, `path=`, `doc=`, `page=`) | [07. تخطي المسارات LFI](../07-server-side-vulnerabilities/03-file-upload-and-traversal/path-traversal-and-lfi.md) | حقن `../../../../etc/passwd` والتجاوزات المزدوجة |
-| `upload_forms.txt` | نقاط رفع الملفات (صور البروفايل، السيرة، المرفقات) | [07. تجاوز فلاتر رفع الملفات](../07-server-side-vulnerabilities/03-file-upload-and-traversal/extension-and-mime-bypasses.md) | رفع شل PHP/PHTML أو ملف SVG محقون بـ XSS |
-| `search_inputs.txt` | معاملات بحث ونصوص تنعكس في الصفحة (`q=`, `search=`) | [08. Reflected XSS](../08-client-side-vulnerabilities/01-xss/reflected-xss-methodology.md) و [SQL Injection](../07-server-side-vulnerabilities/02-sql-and-nosql-injection/union-and-error-based-sqli.md) | حقن وسوم XSS وفحص خطأ علامة الاقتباس `' OR sleep(10)--` |
-| `redirect_params.txt` | معاملات إعادة التوجيه (`next=`, `redirect=`, `return_to=`) | [08. Open Redirect و OAuth](../08-client-side-vulnerabilities/03-open-redirect-and-clickjacking/open-redirect-oauth-stealing.md) | سرقة توكنات OAuth عبر الدمج مع رابط إعادة التوجيه |
-| `checkout_urls.txt` | صفحات الدفع والشراء والسلة (`/cart`, `/checkout`) | [05. السعر السالب والدفع](../05-business-logic-and-workflows/01-financial-and-payment-logic/negative-price-and-zero-amount.md) | تعديل السعر إلى `0.00`، تخطي خطوات الدفع، والتلاعب بالكميات |
-| `coupon_urls.txt` | خانات إدخال كود الخصم والمكافآت | [05. إعادة استخدام الكوبون](../05-business-logic-and-workflows/03-coupons-referrals-and-rewards/coupon-reapplication-and-stacking.md) | تطبيق نفس الكود 5 مرات متتالية أو الصرف المزدوج |
-| `wallet_actions.txt` | سحب الرصيد، التحويلات، صرف بطاقات الهدايا | [05. سباق التزامن HTTP/2](../05-business-logic-and-workflows/04-race-conditions-and-concurrency/single-packet-http2-race.md) | إرسال طلبي صرف متزامنين في حزمة شبكية واحدة (Parallel Request) |
-| `secrets_found.txt` | توكنات ومفاتيح سحابة مستخرجة من الجافاسكريبت | [09. كتابة التقرير فوراً](../09-reporting-and-templates/01-hackerone-bugcrowd-templates.md) | توثيق تسريب مفاتيح AWS أو Stripe وإرسال تقرير عاجل |
-| `httpx_403.txt` | لوحات تحكم تظهر `403 Forbidden` | [02. ترويسات Hop-by-Hop](../02-edge-and-infrastructure/01-reverse-proxy-hop-by-hop-headers.md) و [BFLA](../04-authorization-and-access-control/02-bfla-broken-function-level/http-verb-and-header-override.md) | إضافة `X-Original-URL: /admin` أو `Connection: close` لتجاوز WAF |
-| `cached_urls.txt` | استجابات تحتوي على ترويسة `X-Cache: HIT` | [02. تسميم وخداع الكاش](../02-edge-and-infrastructure/02-web-cache-poisoning.md) | إضافة ترويسات غير مفتاحية `X-Forwarded-Host` أو لاحقة `/test.css` |
-| `ws_endpoints.txt` | قنوات اتصال حي (`ws://`, `wss://`, `/socket.io/`) | [06. اختطاف جلسات الويب سوكيت](../06-api-and-modern-web/03-websockets/cross-site-websocket-hijacking.md) | فحص التحقق من رأس `Origin` لاختطاف المحادثات الحية |
+| `idor_targets.txt` | روابط تحتوي على أرقام ومعرفات (`/user/102`, `?order_id=`) | [[04-authorization-and-access-control/01-idor-and-bola/path-and-numeric-id-tampering|04. BOLA & IDOR]] | استبدال رقم الـ ID برقم مستخدم آخر (مستخدم B) |
+| `api_endpoints.txt` | مسارات الـ REST (`/api/v1/`, `/internal/`, Swagger) | [[06-api-and-modern-web/01-rest-api/mass-assignment-json-injection|06. REST API & Mass Assignment]] | إضافة حقول إدارية في JSON (`"role":"admin"`, `"is_verified":true`) |
+| `graphql_endpoints.txt` | روابط `/graphql` أو `/api/graphql` | [[06-api-and-modern-web/02-graphql/introspection-and-schema-leaks|06. GraphQL Introspection]] | إرسال استعلام Introspection وسحب كود قاعدة البيانات كاملاً |
+| `auth_urls.txt` | صفحات الدخول والتسجيل ونسيت كلمة السر | [[03-authentication-workflow/01-registration/role-parameter-tampering|03. ثغرات التسجيل]] و [[03-authentication-workflow/03-two-factor-auth/2fa-response-status-manipulation|تجاوز 2FA]] | تلاعب معاملات التسجيل، وتعديل استجابة OTP إلى `200 OK` |
+| `reset_pass_urls.txt` | روابط `/forgot-password`, `/reset-password` | [[03-authentication-workflow/04-password-reset/host-header-poisoning-reset|03. تسميم استعادة كلمة السر]] | إضافة `X-Forwarded-Host` لسرقة رابط التعيين عبر Collaborator |
+| `ssrf_params.txt` | معاملات تقبل روابط (`url=`, `pdf=`, `feed=`, `image=`) | [[07-server-side-vulnerabilities/01-ssrf/cloud-metadata-169-254|07. ثغرات SSRF والميتاداتا]] | حقن رابط السحابة `http://169.254.169.254/latest/meta-data/` |
+| `file_params.txt` | معاملات مسارات ملفات (`file=`, `path=`, `doc=`, `page=`) | [[07-server-side-vulnerabilities/03-file-upload-and-traversal/path-traversal-and-lfi|07. تخطي المسارات LFI]] | حقن `../../../../etc/passwd` والتجاوزات المزدوجة |
+| `upload_forms.txt` | نقاط رفع الملفات (صور البروفايل، السيرة، المرفقات) | [[07-server-side-vulnerabilities/03-file-upload-and-traversal/extension-and-mime-bypasses|07. تجاوز فلاتر رفع الملفات]] | رفع شل PHP/PHTML أو ملف SVG محقون بـ XSS |
+| `search_inputs.txt` | معاملات بحث ونصوص تنعكس في الصفحة (`q=`, `search=`) | [[08-client-side-vulnerabilities/01-xss/reflected-xss-methodology|08. Reflected XSS]] و [[07-server-side-vulnerabilities/02-sql-and-nosql-injection/union-and-error-based-sqli|SQL Injection]] | حقن وسوم XSS وفحص خطأ علامة الاقتباس `' OR sleep(10)--` |
+| `redirect_params.txt` | معاملات إعادة التوجيه (`next=`, `redirect=`, `return_to=`) | [[08-client-side-vulnerabilities/03-open-redirect-and-clickjacking/open-redirect-oauth-stealing|08. Open Redirect و OAuth]] | سرقة توكنات OAuth عبر الدمج مع رابط إعادة التوجيه |
+| `checkout_urls.txt` | صفحات الدفع والشراء والسلة (`/cart`, `/checkout`) | [[05-business-logic-and-workflows/01-financial-and-payment-logic/negative-price-and-zero-amount|05. السعر السالب والدفع]] | تعديل السعر إلى `0.00`، تخطي خطوات الدفع، والتلاعب بالكميات |
+| `coupon_urls.txt` | خانات إدخال كود الخصم والمكافآت | [[05-business-logic-and-workflows/03-coupons-referrals-and-rewards/coupon-reapplication-and-stacking|05. إعادة استخدام الكوبون]] | تطبيق نفس الكود 5 مرات متتالية أو الصرف المزدوج |
+| `wallet_actions.txt` | سحب الرصيد، التحويلات، صرف بطاقات الهدايا | [[05-business-logic-and-workflows/04-race-conditions-and-concurrency/single-packet-http2-race|05. سباق التزامن HTTP/2]] | إرسال طلبي صرف متزامنين في حزمة شبكية واحدة (Parallel Request) |
+| `secrets_found.txt` | توكنات ومفاتيح سحابة مستخرجة من الجافاسكريبت | [[09-reporting-and-templates/01-hackerone-bugcrowd-templates|09. كتابة التقرير فوراً]] | توثيق تسريب مفاتيح AWS أو Stripe وإرسال تقرير عاجل |
+| `httpx_403.txt` | لوحات تحكم تظهر `403 Forbidden` | [[02-edge-and-infrastructure/01-reverse-proxy-hop-by-hop-headers|02. ترويسات Hop-by-Hop]] و [[04-authorization-and-access-control/02-bfla-broken-function-level/http-verb-and-header-override|BFLA]] | إضافة `X-Original-URL: /admin` أو `Connection: close` لتجاوز WAF |
+| `cached_urls.txt` | استجابات تحتوي على ترويسة `X-Cache: HIT` | [[02-edge-and-infrastructure/02-web-cache-poisoning|02. تسميم وخداع الكاش]] | إضافة ترويسات غير مفتاحية `X-Forwarded-Host` أو لاحقة `/test.css` |
+| `ws_endpoints.txt` | قنوات اتصال حي (`ws://`, `wss://`, `/socket.io/`) | [[06-api-and-modern-web/03-websockets/cross-site-websocket-hijacking|06. اختطاف جلسات الويب سوكيت]] | فحص التحقق من رأس `Origin` لاختطاف المحادثات الحية |
 
 ---
 
@@ -116,3 +120,4 @@ subzy run --targets resolved.txt --hide_fails
     4. افتح params_found.txt       -> توجه إلى [07-server-side] و [08-client-side]
     5. اختبر مسار الشراء والسلة    -> توجه إلى [05-business-logic-and-workflows]
 ```
+

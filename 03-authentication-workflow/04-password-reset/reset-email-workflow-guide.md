@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/04-password-reset/README|📁 04-password-reset]]
+
+---
+
 ممتاز 🔥  
 أنت الآن وصلت لمنطقة **الذهب الحقيقي في Bug Bounty**:  
 صفحات **Reset Password** و **Verify Email**.

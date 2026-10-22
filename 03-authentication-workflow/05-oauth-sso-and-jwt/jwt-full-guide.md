@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/05-oauth-sso-and-jwt/README|📁 05-oauth-sso-and-jwt]]
+
+---
+
 ## الدليل العملي لصيد ثغرات JWT (JSON Web Tokens) خطوة بخطوة
 
 ثغرات JWT من أكثر الثغرات قيمة في برامج Bug Bounty لأنها تسمح بتجاوز المصادقة بالكامل والوصول إلى صلاحيات المسؤول. سأشرح لك كل ثغرة بطلب حقيقي وخطوات عملية.

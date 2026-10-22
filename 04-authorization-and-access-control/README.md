@@ -20,19 +20,19 @@ flowchart TD
 
 ## 📑 محتويات هذا المسار
 
-### 1. [01-idor-and-bola/](01-idor-and-bola/) (معرفات الكائنات غير الآمنة)
-- [التلاعب بالمعرفات الرقمية والمسارات](01-idor-and-bola/path-and-numeric-id-tampering.md)
-- [استخراج واستغلال معرّفات UUID / GUID](01-idor-and-bola/uuid-and-guid-leak-exploits.md)
-- [التلاعب بطرق HTTP وتلويث المعاملات](01-idor-and-bola/method-swapping-and-pollution.md)
-- 📖 [الدليل الشامل العملي لثغرات BOLA (387 سطراً)](01-idor-and-bola/bola-full-guide.md)
+### 1. [[04-authorization-and-access-control/01-idor-and-bola/README|01-idor-and-bola/]] (معرفات الكائنات غير الآمنة)
+- [[04-authorization-and-access-control/01-idor-and-bola/path-and-numeric-id-tampering|التلاعب بالمعرفات الرقمية والمسارات]]
+- [[04-authorization-and-access-control/01-idor-and-bola/uuid-and-guid-leak-exploits|استخراج واستغلال معرّفات UUID / GUID]]
+- [[04-authorization-and-access-control/01-idor-and-bola/method-swapping-and-pollution|التلاعب بطرق HTTP وتلويث المعاملات]]
+- 📖 [[04-authorization-and-access-control/01-idor-and-bola/bola-full-guide|الدليل الشامل العملي لثغرات BOLA (387 سطراً)]]
 
-### 2. [02-bfla-broken-function-level/](02-bfla-broken-function-level/) (صلاحيات الدوال ومسارات الإدارة)
-- [الوصول لنقاط الإدارة بتوكن مستخدم عادي](02-bfla-broken-function-level/admin-endpoint-access.md)
-- [تجاوز الصلاحيات عبر تبديل الـ Verbs وترويسات التجاوز](02-bfla-broken-function-level/http-verb-and-header-override.md)
-- 📖 [الدليل الشامل العملي لثغرات BFLA (362 سطراً)](02-bfla-broken-function-level/bfla-full-guide.md)
+### 2. [[04-authorization-and-access-control/02-bfla-broken-function-level/README|02-bfla-broken-function-level/]] (صلاحيات الدوال ومسارات الإدارة)
+- [[04-authorization-and-access-control/02-bfla-broken-function-level/admin-endpoint-access|الوصول لنقاط الإدارة بتوكن مستخدم عادي]]
+- [[04-authorization-and-access-control/02-bfla-broken-function-level/http-verb-and-header-override|تجاوز الصلاحيات عبر تبديل الـ Verbs وترويسات التجاوز]]
+- 📖 [[04-authorization-and-access-control/02-bfla-broken-function-level/bfla-full-guide|الدليل الشامل العملي لثغرات BFLA (362 سطراً)]]
 
-### 3. [03-privilege-escalation/](03-privilege-escalation/) (تصعيد الصلاحيات الكامل)
-- [تصعيد الصلاحيات الرأسي (Vertical PrivEsc)](03-privilege-escalation/vertical-privilege-escalation.md)
-- [تصعيد الصلاحيات الأفقي (Horizontal PrivEsc)](03-privilege-escalation/horizontal-privilege-escalation.md)
-- [تصعيد الصلاحيات المؤسسي والسحابي (Cross-Tenant)](03-privilege-escalation/cross-tenant-cloud-privesc.md)
-- 📖 [الدليل الشامل لسيناريوهات تصعيد الصلاحيات (568 سطراً)](03-privilege-escalation/prevesc-full-guide.md)
+### 3. [[04-authorization-and-access-control/03-privilege-escalation/README|03-privilege-escalation/]] (تصعيد الصلاحيات الكامل)
+- [[04-authorization-and-access-control/03-privilege-escalation/vertical-privilege-escalation|تصعيد الصلاحيات الرأسي (Vertical PrivEsc)]]
+- [[04-authorization-and-access-control/03-privilege-escalation/horizontal-privilege-escalation|تصعيد الصلاحيات الأفقي (Horizontal PrivEsc)]]
+- [[04-authorization-and-access-control/03-privilege-escalation/cross-tenant-cloud-privesc|تصعيد الصلاحيات المؤسسي والسحابي (Cross-Tenant)]]
+- 📖 [[04-authorization-and-access-control/03-privilege-escalation/prevesc-full-guide|الدليل الشامل لسيناريوهات تصعيد الصلاحيات (568 سطراً)]]

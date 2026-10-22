@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/02-login-and-sessions/README|📁 02-login-and-sessions]]
+
+---
+
 # 🔨 تخمين كلمة المرور وتجاوز قفل الحساب (Brute-Force & Lockout Bypass)
 
 > **المرحلة**: 03.2 | **الخطورة**: Medium / High | **متوسط المكافأة**: $500 - $2,500

@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/05-oauth-sso-and-jwt/README|📁 05-oauth-sso-and-jwt]]
+
+---
+
 # 🔄 ثغرات الـ Refresh Tokens ودورة حياة التوكنات
 
 > **المرحلة**: 03.5 | **الخطورة**: Medium / High | **متوسط المكافأة**: $750 - $2,500

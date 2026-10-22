@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[06-api-and-modern-web/README|🚀 واجهات API والويب الحديث]] / [[06-api-and-modern-web/03-websockets/README|📁 03-websockets]]
+
+---
+
 # 💬 حقن الإطارات غير المصرح بها (WebSocket Frame Injection)
 
 > **المرحلة**: 06.3 | **الخطورة**: High | **متوسط المكافأة**: $1,000 - $4,000

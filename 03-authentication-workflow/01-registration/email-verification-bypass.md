@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/01-registration/README|📁 01-registration]]
+
+---
+
 # ✉️ تجاوز التحقق من البريد الإلكتروني (Email Verification Bypass)
 
 > **المرحلة**: 03.1 | **الخطورة**: Medium / High | **متوسط المكافأة**: $500 - $2,000

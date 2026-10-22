@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/04-password-reset/README|📁 04-password-reset]]
+
+---
+
 # 🎯 تعديل الحساب في مسار الاستعادة (IDOR in Password Reset)
 
 > **المرحلة**: 03.4 | **الخطورة**: Critical | **متوسط المكافأة**: $2,500 - $8,000

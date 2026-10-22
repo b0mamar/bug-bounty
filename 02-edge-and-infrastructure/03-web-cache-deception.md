@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[02-edge-and-infrastructure/README|🌐 البنية التحتية والبروكسي]]
+
+---
+
 # 🎭 03 - خداع الكاش (Web Cache Deception)
 
 > **المرحلة**: 02.3 | **الخطورة**: High / Critical | **متوسط المكافأة**: \$1,500 - \$6,000

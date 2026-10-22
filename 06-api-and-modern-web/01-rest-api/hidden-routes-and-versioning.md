@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[06-api-and-modern-web/README|🚀 واجهات API والويب الحديث]] / [[06-api-and-modern-web/01-rest-api/README|📁 01-rest-api]]
+
+---
+
 # 🔍 المسارات المخفية وتغيير الإصدارات (API Versioning & Hidden Endpoints)
 
 > **المرحلة**: 06.1 | **الخطورة**: Medium / High | **متوسط المكافأة**: $750 - $3,500

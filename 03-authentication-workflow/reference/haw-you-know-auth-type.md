@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/reference/README|📁 reference]]
+
+---
+
 ممتاز 👌  
 السؤال الحقيقي للمحترف هو:  
 **كيف أكتشف نظام الـ Authentication الذي يستخدمه الموقع من خلال الترافيك؟**

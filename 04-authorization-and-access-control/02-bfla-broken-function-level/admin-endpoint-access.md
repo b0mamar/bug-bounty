@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[04-authorization-and-access-control/README|🛡️ التحكم بالوصول والصلاحيات]] / [[04-authorization-and-access-control/02-bfla-broken-function-level/README|📁 02-bfla-broken-function-level]]
+
+---
+
 # 🛡️ الوصول لنقاط الإدارة بتوكن مستخدم عادي (Admin Endpoint BFLA)
 
 > **المرحلة**: 04.2 | **الخطورة**: Critical | **متوسط المكافأة**: $2,000 - $7,500

@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[03-authentication-workflow/README|🔐 المصادقة والجلسات]] / [[03-authentication-workflow/02-login-and-sessions/README|📁 02-login-and-sessions]]
+
+---
+
 # ⏳ عدم انتهاء الجلسة وتسجيل الخروج الناقص (Session Expiration Flaws)
 
 > **المرحلة**: 03.2 | **الخطورة**: Medium | **متوسط المكافأة**: $300 - $1,500

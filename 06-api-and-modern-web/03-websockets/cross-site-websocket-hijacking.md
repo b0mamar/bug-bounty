@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[06-api-and-modern-web/README|🚀 واجهات API والويب الحديث]] / [[06-api-and-modern-web/03-websockets/README|📁 03-websockets]]
+
+---
+
 # 🎣 اختطاف جلسات الويب سوكيت عبر المواقع (CSWSH)
 
 > **المرحلة**: 06.3 | **الخطورة**: High / Critical | **متوسط المكافأة**: $1,500 - $5,000

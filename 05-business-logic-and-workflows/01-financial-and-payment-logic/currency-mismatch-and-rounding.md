@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[05-business-logic-and-workflows/README|🧠 منطق الأعمال]] / [[05-business-logic-and-workflows/01-financial-and-payment-logic/README|📁 01-financial-and-payment-logic]]
+
+---
+
 # 💱 اختلاف العملات وكسور التقريب (Currency Mismatch & Rounding Flaws)
 
 > **المرحلة**: 05.1 | **الخطورة**: High / Critical | **متوسط المكافأة**: $1,500 - $5,000

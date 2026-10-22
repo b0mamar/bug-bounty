@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[07-server-side-vulnerabilities/README|🖥️ ثغرات جانب الخادم]] / [[07-server-side-vulnerabilities/02-sql-and-nosql-injection/README|📁 02-sql-and-nosql-injection]]
+
+---
+
 # ⏱️ الحقن الأعمى والزمني (Blind & Time-Based SQLi)
 
 > **المرحلة**: 07.2 | **الخطورة**: High / Critical | **متوسط المكافأة**: $2,000 - $7,000

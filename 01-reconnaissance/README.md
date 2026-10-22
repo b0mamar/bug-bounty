@@ -24,15 +24,15 @@ flowchart TD
 
 | الملف | الوصف | الأدوات المستخدمة |
 |---|---|---|
-| [01. اكتشاف النطاق والأصول](01-scope-and-asset-discovery.md) | اكتشاف أرقام ASN، شبكات CIDR، والاستحواذات | `amass intel`, `bgpview`, `whois` |
-| [02. استخراج النطاقات الفرعية](02-subdomain-enumeration.md) | استخراج النطاقات السلبي والنشط والتخمين | `subfinder`, `chaos`, `puredns`, `dnsx` |
-| [03. فحص المنافذ والخدمات](03-port-scanning-and-probing.md) | فحص المنافذ السريع واكتشاف التقنيات وHTTP | `naabu`, `nmap`, `httpx` |
-| [04. الزحف وجمع الروابط](04-crawling-and-endpoint-discovery.md) | زحف الأرشيف والزحف الحي واستخراج المسارات | `katana`, `gau`, `waybackurls`, `uro` |
-| [05. أسرار ملفات الجافاسكريبت](05-javascript-secrets-and-apis.md) | استخراج التوكنات، الـ API Keys ونقاط النهاية المخفية | `SecretFinder`, `mantra`, `subjs` |
-| [06. فحص وتخمين الباراميترات](06-parameter-and-content-fuzzing.md) | اكتشاف الباراميترات المخفية وفحص المجلدات | `arjun`, `ffuf`, `dirsearch` |
-| [⚡ منهجية وسير عمل NahamSec من الفيديو](nahamsec-recon.md) | سير العمل العملي من الفيديو وإعداد الخادم والـ One-Liner | `pdctl`, `subfinder`, `alterx`, `katana` |
-| [🚀 المنهجية المتكاملة وفق أفضل الممارسات](nahamsec-best-practice.md) | المرجع الشامل والدائم مع سكربت الإنتاج وماذا تفعل بعد الاستطلاع | `dnsx -wd`, `SecretFinder`, `uro`, `arjun` |
-| [🧭 خارطة ربط مخرجات الاستطلاع بالأقسام التسعة](nahamsec-recon-to-modules.md) | جدول توجيه دقيق يربط كل ملف نصي بالقسم والملف المستهدف وأدوات متقدمة | `Shodan`, `FFUF VHost`, `ParamSpider`, `Subzy` |
+| [[01-reconnaissance/01-scope-and-asset-discovery|01. اكتشاف النطاق والأصول]] | اكتشاف أرقام ASN، شبكات CIDR، والاستحواذات | `amass intel`, `bgpview`, `whois` |
+| [[01-reconnaissance/02-subdomain-enumeration|02. استخراج النطاقات الفرعية]] | استخراج النطاقات السلبي والنشط والتخمين | `subfinder`, `chaos`, `puredns`, `dnsx` |
+| [[01-reconnaissance/03-port-scanning-and-probing|03. فحص المنافذ والخدمات]] | فحص المنافذ السريع واكتشاف التقنيات وHTTP | `naabu`, `nmap`, `httpx` |
+| [[01-reconnaissance/04-crawling-and-endpoint-discovery|04. الزحف وجمع الروابط]] | زحف الأرشيف والزحف الحي واستخراج المسارات | `katana`, `gau`, `waybackurls`, `uro` |
+| [[01-reconnaissance/05-javascript-secrets-and-apis|05. أسرار ملفات الجافاسكريبت]] | استخراج التوكنات، الـ API Keys ونقاط النهاية المخفية | `SecretFinder`, `mantra`, `subjs` |
+| [[01-reconnaissance/06-parameter-and-content-fuzzing|06. فحص وتخمين الباراميترات]] | اكتشاف الباراميترات المخفية وفحص المجلدات | `arjun`, `ffuf`, `dirsearch` |
+| [[01-reconnaissance/nahamsec-recon|⚡ منهجية وسير عمل NahamSec من الفيديو]] | سير العمل العملي من الفيديو وإعداد الخادم والـ One-Liner | `pdctl`, `subfinder`, `alterx`, `katana` |
+| [[01-reconnaissance/nahamsec-best-practice|🚀 المنهجية المتكاملة وفق أفضل الممارسات]] | المرجع الشامل والدائم مع سكربت الإنتاج وماذا تفعل بعد الاستطلاع | `dnsx -wd`, `SecretFinder`, `uro`, `arjun` |
+| [[01-reconnaissance/nahamsec-recon-to-modules|🧭 خارطة ربط مخرجات الاستطلاع بالأقسام التسعة]] | جدول توجيه دقيق يربط كل ملف نصي بالقسم والملف المستهدف وأدوات متقدمة | `Shodan`, `FFUF VHost`, `ParamSpider`, `Subzy` |
 
 ---
 

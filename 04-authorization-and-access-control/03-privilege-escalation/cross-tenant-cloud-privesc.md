@@ -1,3 +1,7 @@
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[04-authorization-and-access-control/README|🛡️ التحكم بالوصول والصلاحيات]] / [[04-authorization-and-access-control/03-privilege-escalation/README|📁 03-privilege-escalation]]
+
+---
+
 # 🏢 تصعيد الصلاحيات المتقدم وتجاوز حدود الشركات (Cross-Tenant & Advanced PrivEsc)
 
 > **المرحلة**: 04 - التحكم بالوصول والصلاحيات | **الخطورة**: Critical | **متوسط المكافأة**: $3,000 - $10,000
