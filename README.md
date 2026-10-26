@@ -32,6 +32,8 @@
 | **كائنات JSON متداخلة في NodeJS أو __proto__** | Prototype Pollution to RCE | [[06-api-and-modern-web/04-prototype-pollution/prototype-pollution|تلويث النموذج الأولي]] | \$2,000 - \$10,000 |
 | **نطاق فرعي يظهر خطأ 404 أو NoSuchBucket** | Subdomain Takeover | [[02-edge-and-infrastructure/05-subdomain-takeover|الاستيلاء على النطاقات]] | \$1,000 - \$4,500 |
 | **معامل رابط ينعكس في ترويسات الاستجابة** | CRLF Injection | [[02-edge-and-infrastructure/06-crlf-injection|حقن ترويسات الاستجابة]] | \$500 - \$3,000 |
+| **برنامج بنطاق فردي محدد (Single Target / API)** | Single Target Deep Recon | [[01-reconnaissance/single-target-web-recon|استطلاع الهدف الفردي المتقدم]] | \$1,000 - \$10,000 |
+| **استكشاف مسارات ومعاملات التطبيق أثناء التصفح** | Burp Suite Recon & Mapping | [[01-reconnaissance/burp-suite-recon-guide|استطلاع Burp Suite الشامل]] | الأساس لكل صيد |
 
 ---
 
@@ -68,6 +70,8 @@ flowchart TD
 7. [[01-reconnaissance/nahamsec-recon|⚡ سير عمل NahamSec و ProjectDiscovery من الفيديو]]
 8. [[01-reconnaissance/nahamsec-best-practice|🚀 منهجية الاستطلاع المتكاملة وفق أفضل الممارسات الدائمة]]
 9. [[01-reconnaissance/nahamsec-recon-to-modules|🧭 خارطة ربط مخرجات الاستطلاع بالأقسام التسعة والأدوات المتقدمة]]
+10. [[01-reconnaissance/single-target-web-recon|🎯 منهجية استطلاع الهدف الفردي ونطاق الويب المحدود (Single Target Web Recon)]]
+11. [[01-reconnaissance/burp-suite-recon-guide|🛡️ منهجية الاستطلاع الشامل داخل Burp Suite (Burp Recon Master)]]
 
 ---
 

@@ -33,6 +33,21 @@ flowchart TD
 | [[01-reconnaissance/nahamsec-recon|⚡ منهجية وسير عمل NahamSec من الفيديو]] | سير العمل العملي من الفيديو وإعداد الخادم والـ One-Liner | `pdctl`, `subfinder`, `alterx`, `katana` |
 | [[01-reconnaissance/nahamsec-best-practice|🚀 المنهجية المتكاملة وفق أفضل الممارسات]] | المرجع الشامل والدائم مع سكربت الإنتاج وماذا تفعل بعد الاستطلاع | `dnsx -wd`, `SecretFinder`, `uro`, `arjun` |
 | [[01-reconnaissance/nahamsec-recon-to-modules|🧭 خارطة ربط مخرجات الاستطلاع بالأقسام التسعة]] | جدول توجيه دقيق يربط كل ملف نصي بالقسم والملف المستهدف وأدوات متقدمة | `Shodan`, `FFUF VHost`, `ParamSpider`, `Subzy` |
+| [[01-reconnaissance/single-target-web-recon|🎯 استطلاع الهدف الفردي ونطاق الويب المحدود]] | منهجية الصيد الكاملة عندما يكون النطاق موقعاً واحداً أو واجهة API | `waymore`, `katana -headless`, `unwebpack-sourcemap`, `x8`, `ffuf -ac` |
+| [[01-reconnaissance/burp-suite-recon-guide|🛡️ استطلاع Burp Suite الشامل (Burp Recon Master)]] | السير الميداني، إضافات GAP و Param Miner، وفحص Site Map والمقارنة | `Burp Suite`, `GAP`, `Param Miner`, `JS Miner`, `Logger++`, `Autorize` |
+
+---
+
+## 🧭 مسارا الاستطلاع: أيهما تختار لهدفك؟
+
+```mermaid
+graph TD
+    Start["بدء فحص الهدف الجديد"] --> Decision{"هل البرنامج يسمح بنطاقات فرعية متعددة؟<br/>(*.target.com)"}
+    Decision -- "نعم (Wildcard / Wide Scope)" --> WidePath["المسار الأول: استطلاع النطاق العريض<br/>[[01-reconnaissance/nahamsec-best-practice|سير عمل NahamSec و ProjectDiscovery]]"]
+    Decision -- "لا (Single Domain / Single App / API)" --> SinglePath["المسار الثاني: استطلاع الهدف الفردي العميق<br/>[[01-reconnaissance/single-target-web-recon|منهجية الهدف الفردي]] + [[01-reconnaissance/burp-suite-recon-guide|استطلاع Burp Suite]]"]
+    WidePath --> Modules["الانتقال للأقسام التسعة وصيد الثغرات"]
+    SinglePath --> Modules
+```
 
 ---
 

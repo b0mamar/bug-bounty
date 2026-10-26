@@ -5,6 +5,27 @@
 
 ---
 
+## 0. إعداد استطلاع الهدف الفردي وبناء الـ Site Map ➡️ [[01-reconnaissance/single-target-web-recon|📖 استطلاع الهدف الفردي]] | [[01-reconnaissance/burp-suite-recon-guide|📖 استطلاع Burp Suite]]
+*(عند استلام هدف ويب محدد بنطاق واحد أو تطبيق ويب / API)*
+
+- [ ] **عزل الـ Scope في Burp**:
+  - أضف النطاق في **Target > Scope** مع استبعاد مسارات تسجيل الخروج (`.*logout.*`, `.*signout.*`).
+  - فعّل خيار **Show only in-scope items** في Proxy HTTP history لإخفاء إعلانات وخدمات الطرف الثالث.
+- [ ] **السير الميداني بحسابين (App Walking)**:
+  - تصفح كافة ميزات التطبيق (حساب A وحساب B) لتسجيل كل زر ومسار ونموذج في شجرة الموقع.
+- [ ] **استرجاع السورس عبر Source Maps (`.js.map`)**:
+  - افحص ملفات الـ JS بحثاً عن `//# sourceMappingURL=`.
+  - فك الخريطة بـ `unwebpack-sourcemap` أو `unmapjs` لاسترجاع الكود المصدري الأصلي (`.ts`, `.vue`) ومسارات الـ API المخفية.
+- [ ] **استخراج الروابط من الأرشيف والزحف الحي**:
+  - شغّل: `waymore -i target.com -mode U` و `katana -u https://target.com -jc -depth 3`.
+- [ ] **صيد الترويسات والمعاملات المخفية**:
+  - في Burp، انقر بالزر الأيمن وشغّل **Param Miner > Guess headers** لاكتشاف ترويسات البروكسي (`X-Forwarded-Host`, `X-Original-URL`).
+  - شغّل `x8` أو `arjun` على نقاط النهاية الحساسة لاكتشاف معاملات GET و JSON الخفية.
+- [ ] **كشف ثغرات الصلاحيات آلياً (Compare Site Maps)**:
+  - استخدم **Engagement tools > Compare site maps** لمقارنة شجرة حساب المسؤول مع حساب المستخدم العادي.
+
+---
+
 ## 1. فحص معاملات المعرّفات (Parameters with IDs) ➡️ [[04-authorization-and-access-control/01-idor-and-bola/path-and-numeric-id-tampering|📖 دليل BOLA / IDOR]]
 *(عند رؤية `id=`, `user_id=`, `account_id=`, `order=`, `doc=`, `file=`)*
 
