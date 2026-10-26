@@ -5,9 +5,15 @@
 
 ---
 
-## 0. إعداد استطلاع الهدف الفردي وبناء الـ Site Map ➡️ [[01-reconnaissance/single-target-web-recon|📖 استطلاع الهدف الفردي]] | [[01-reconnaissance/burp-suite-recon-guide|📖 استطلاع Burp Suite]]
-*(عند استلام هدف ويب محدد بنطاق واحد أو تطبيق ويب / API)*
+## 0. البداية السريعة: فحص المتصفح (Firefox) وإعداد Burp Suite ➡️ [[01-reconnaissance/00-hunting-compass-and-approaches|🧭 بوصلة الصائد]] | [[01-reconnaissance/browser-engine-and-url-tricks|🦊 خدعة ..;/ والمتصفح]] | [[01-reconnaissance/single-target-web-recon|🎯 الهدف الفردي]] | [[01-reconnaissance/burp-suite-recon-guide|🛡️ استطلاع Burp]]
+*(أول ما تفعله عند فتح أي موقع أو تطبيق ويب جديد)*
 
+- [ ] **فحص المتصفح السريع وكشف المحرك (أول 5 دقائق في Firefox)**:
+  - اكشف المحرك عبر **Wappalyzer** وأسماء الكوكيز (`JSESSIONID` = Java، `PHPSESSID` = PHP، `ASP.NET_SessionId` = IIS).
+  - اكسر المسار في شريط العنوان بـ `/..;/` و `/%` لإظهار صفحة الخطأ الحقيقية للمحرك الخلفي.
+  - **إذا كان Java (Tomcat/Spring)**: جرب `/..;/admin`، `/..;/actuator/env`، `/static/..;/WEB-INF/web.xml`، `/app/..;/..;/..;/etc/passwd`.
+  - **إذا كان Nginx**: جرب خدعة غياب الشرطة المائلة: `/static../.env`، `/assets../etc/passwd`.
+  - افتح أي صورة أو ملف PDF في تبويب جديد؛ إذا كان الرابط يحتوي على `?file=` أو `?path=`، جرب LFI (`../../../../etc/passwd`) فوراً!
 - [ ] **عزل الـ Scope في Burp**:
   - أضف النطاق في **Target > Scope** مع استبعاد مسارات تسجيل الخروج (`.*logout.*`, `.*signout.*`).
   - فعّل خيار **Show only in-scope items** في Proxy HTTP history لإخفاء إعلانات وخدمات الطرف الثالث.

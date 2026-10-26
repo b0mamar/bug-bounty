@@ -211,3 +211,4 @@ sequenceDiagram
   - [[04-authorization-and-access-control/02-bfla-broken-function-level/admin-endpoint-access|📖 فحص ثغرات BFLA وتجاوز صلاحيات الإدارة]]
   - [[06-api-and-modern-web/01-rest-api/mass-assignment-json-injection|📖 فحص ثغرات Mass Assignment في الـ APIs]]
   - [[00-MASTER-CHECKLIST|⚡ العودة لقائمة الفحص السريعة الموحدة]]
+

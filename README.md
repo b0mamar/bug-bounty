@@ -34,6 +34,8 @@
 | **معامل رابط ينعكس في ترويسات الاستجابة** | CRLF Injection | [[02-edge-and-infrastructure/06-crlf-injection|حقن ترويسات الاستجابة]] | \$500 - \$3,000 |
 | **برنامج بنطاق فردي محدد (Single Target / API)** | Single Target Deep Recon | [[01-reconnaissance/single-target-web-recon|استطلاع الهدف الفردي المتقدم]] | \$1,000 - \$10,000 |
 | **استكشاف مسارات ومعاملات التطبيق أثناء التصفح** | Burp Suite Recon & Mapping | [[01-reconnaissance/burp-suite-recon-guide|استطلاع Burp Suite الشامل]] | الأساس لكل صيد |
+| **فحص سريع من المتصفح وكشف محرك الموقع (`..;/`)** | Parser Logic & Engine LFI | [[01-reconnaissance/browser-engine-and-url-tricks|حيل المتصفح وخدعة ..;/ و LFI]] | \$1,500 - \$8,000 |
+| **حائر من أين تبدأ أو كيف تستطلع لثغرة محددة؟** | Bug-First Recon & 4 Schools | [[01-reconnaissance/00-hunting-compass-and-approaches|بوصلة الصائد ومدارس الصيد الأربع]] | خارطة الطريق |
 
 ---
 
@@ -61,17 +63,19 @@ flowchart TD
 ---
 
 ### 🔭 [[01-reconnaissance/README|01-reconnaissance/]]
-1. [[01-reconnaissance/01-scope-and-asset-discovery|01. اكتشاف النطاق والأصول المؤسسية]]
-2. [[01-reconnaissance/02-subdomain-enumeration|02. استخراج وتصفية النطاقات الفرعية]]
-3. [[01-reconnaissance/03-port-scanning-and-probing|03. فحص المنافذ والخدمات الحية]]
-4. [[01-reconnaissance/04-crawling-and-endpoint-discovery|04. الزحف واستخراج الروابط والمسارات]]
-5. [[01-reconnaissance/05-javascript-secrets-and-apis|05. تحليل ملفات JavaScript واكتشاف الأسرار]]
-6. [[01-reconnaissance/06-parameter-and-content-fuzzing|06. استخراج وتخمين الباراميترات المخفية]]
-7. [[01-reconnaissance/nahamsec-recon|⚡ سير عمل NahamSec و ProjectDiscovery من الفيديو]]
-8. [[01-reconnaissance/nahamsec-best-practice|🚀 منهجية الاستطلاع المتكاملة وفق أفضل الممارسات الدائمة]]
-9. [[01-reconnaissance/nahamsec-recon-to-modules|🧭 خارطة ربط مخرجات الاستطلاع بالأقسام التسعة والأدوات المتقدمة]]
-10. [[01-reconnaissance/single-target-web-recon|🎯 منهجية استطلاع الهدف الفردي ونطاق الويب المحدود (Single Target Web Recon)]]
-11. [[01-reconnaissance/burp-suite-recon-guide|🛡️ منهجية الاستطلاع الشامل داخل Burp Suite (Burp Recon Master)]]
+0. [[01-reconnaissance/00-hunting-compass-and-approaches|🧭 بوصلة الصائد الشاملة: من أين تبدأ؟ ومدارس الصيد الأربع + الاستطلاع الموجه بالثغرة]]
+1. [[01-reconnaissance/browser-engine-and-url-tricks|🦊 كورس الصيد السريع من المتصفح: كشف محرك الموقع، خدعة ..;/، واكتشاف LFI بدون أدوات]]
+2. [[01-reconnaissance/01-scope-and-asset-discovery|01. اكتشاف النطاق والأصول المؤسسية]]
+3. [[01-reconnaissance/02-subdomain-enumeration|02. استخراج وتصفية النطاقات الفرعية]]
+4. [[01-reconnaissance/03-port-scanning-and-probing|03. فحص المنافذ والخدمات الحية]]
+5. [[01-reconnaissance/04-crawling-and-endpoint-discovery|04. الزحف واستخراج الروابط والمسارات]]
+6. [[01-reconnaissance/05-javascript-secrets-and-apis|05. تحليل ملفات JavaScript واكتشاف الأسرار]]
+7. [[01-reconnaissance/06-parameter-and-content-fuzzing|06. استخراج وتخمين الباراميترات المخفية]]
+8. [[01-reconnaissance/nahamsec-recon|⚡ سير عمل NahamSec و ProjectDiscovery من الفيديو]]
+9. [[01-reconnaissance/nahamsec-best-practice|🚀 منهجية الاستطلاع المتكاملة وفق أفضل الممارسات الدائمة]]
+10. [[01-reconnaissance/nahamsec-recon-to-modules|🧭 خارطة ربط مخرجات الاستطلاع بالأقسام التسعة والأدوات المتقدمة]]
+11. [[01-reconnaissance/single-target-web-recon|🎯 منهجية استطلاع الهدف الفردي ونطاق الويب المحدود (Single Target Web Recon)]]
+12. [[01-reconnaissance/burp-suite-recon-guide|🛡️ منهجية الاستطلاع الشامل داخل Burp Suite (Burp Recon Master)]]
 
 ---
 
