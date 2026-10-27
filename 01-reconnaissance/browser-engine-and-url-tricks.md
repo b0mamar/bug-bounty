@@ -230,3 +230,4 @@ https://target.com/download?file=..\..\..\..\windows\win.ini
 - [[01-reconnaissance/00-hunting-compass-and-approaches|🧭 العودة إلى بوصلة الصائد ومدارس الصيد الأربع]]
 - [[07-server-side-vulnerabilities/03-file-upload-and-traversal/path-traversal-and-lfi|📂 الدليل الكامل لثغرات LFI وتخطي المسارات وحمولاتها]]
 - [[02-edge-and-infrastructure/01-reverse-proxy-hop-by-hop-headers|🌐 التلاعب بالبروكسي العكسي وترويسات الحماية]]
+

@@ -57,6 +57,9 @@ flowchart TD
 
 ## 🗂️ الفهرس الكامل للمستودع
 
+### 🧠 [[00-BUGS-MEMORIZATION-SHEET|00-BUGS-MEMORIZATION-SHEET.md]] (جديد! ورقة الحفظ والمذاكرة الذهنية الشاملة)
+> بطاقات الحفظ الذهنية لجميع الثغرات وأماكن تواجدها + مطابقة 100% لـ **OWASP Web Top 10** و **OWASP API Top 10**.
+
 ### 📋 [[00-MASTER-CHECKLIST|00-MASTER-CHECKLIST.md]]
 > قائمة الفحص السريعة الموحدة لجميع الثغرات لاستخدامها مباشرة أثناء الفحص في Burp Suite.
 
@@ -115,7 +118,7 @@ flowchart TD
 ---
 
 ### 🚀 [[06-api-and-modern-web/README|06-api-and-modern-web/]]
-- **REST APIs**: [[06-api-and-modern-web/01-rest-api/hidden-routes-and-versioning|المسارات المخفية وتغيير الإصدارات]] | [[06-api-and-modern-web/01-rest-api/mass-assignment-json-injection|حقن المعاملات Mass Assignment]] | [[06-api-and-modern-web/01-rest-api/excessive-data-exposure|كشف البيانات الزائدة Excessive Data]] | [[06-api-and-modern-web/01-rest-api/bopla-combined-testing|هجوم BOPLA المتكامل]] | [[06-api-and-modern-web/01-rest-api/mass-assignment-full-guide|الدليل الكامل (569 سطراً)]]
+- **REST APIs**: [[06-api-and-modern-web/01-rest-api/hidden-routes-and-versioning|المسارات المخفية وتغيير الإصدارات]] | [[06-api-and-modern-web/01-rest-api/mass-assignment-json-injection|حقن المعاملات Mass Assignment]] | [[06-api-and-modern-web/01-rest-api/excessive-data-exposure|كشف البيانات الزائدة Excessive Data]] | [[06-api-and-modern-web/01-rest-api/bopla-combined-testing|هجوم BOPLA المتكامل]] | [[06-api-and-modern-web/01-rest-api/secondary-context-and-cspt|تخطي مسارات الـ API و CSPT (API10)]] | [[06-api-and-modern-web/01-rest-api/mass-assignment-full-guide|الدليل الكامل (569 سطراً)]]
 - **GraphQL**: [[06-api-and-modern-web/02-graphql/introspection-and-schema-leaks|استخراج المخطط Introspection]] | [[06-api-and-modern-web/02-graphql/batch-queries-auth-bypass|هجمات التجميع Batching]] | [[06-api-and-modern-web/02-graphql/nested-query-dos|الاستعلامات الدائرية DoS]]
 - **WebSockets**: [[06-api-and-modern-web/03-websockets/cross-site-websocket-hijacking|اختطاف جلسات CSWSH]] | [[06-api-and-modern-web/03-websockets/unauthenticated-frames-and-injection|حقن الإطارات غير المصرح بها]] | [[06-api-and-modern-web/03-websockets/websocket-bugs-full-guide|دليل الويب سوكيت الكامل]]
 - **تسميم النماذج الأولية**: [[06-api-and-modern-web/04-prototype-pollution/prototype-pollution|تلويث الـ Prototype والتصعيد لـ RCE (Prototype Pollution)]]
@@ -135,6 +138,7 @@ flowchart TD
 - **XSS**: [[08-client-side-vulnerabilities/01-xss/reflected-xss-methodology|Reflected XSS]] | [[08-client-side-vulnerabilities/01-xss/stored-xss-methodology|Stored XSS]] | [[08-client-side-vulnerabilities/01-xss/dom-xss-sources-and-sinks|DOM XSS Sources & Sinks]] | [[08-client-side-vulnerabilities/01-xss/waf-bypass-and-payloads|تجاوز الجدران النارية WAF]] | [[08-client-side-vulnerabilities/01-xss/xss-full-guide|الدليل الشامل لـ XSS (967 سطراً)]] | [[08-client-side-vulnerabilities/01-xss/xss-payloads-full|ترسانة الحمولات (1,036 سطراً)]]
 - **CSRF & CORS**: [[08-client-side-vulnerabilities/02-csrf-and-cors/samesite-and-csrf-bypasses|تجاوز SameSite وهجمات CSRF]] | [[08-client-side-vulnerabilities/02-csrf-and-cors/cors-null-and-subdomain-exploits|استغلال CORS وسرقة البيانات]]
 - **Open Redirect & UI**: [[08-client-side-vulnerabilities/03-open-redirect-and-clickjacking/open-redirect-oauth-stealing|إعادة التوجيه وسرقة توكنات OAuth]] | [[08-client-side-vulnerabilities/03-open-redirect-and-clickjacking/clickjacking-poc-framing|اختطاف النقرات Clickjacking]]
+- **Web Messaging & DOM**: [[08-client-side-vulnerabilities/04-postmessage-and-dom/postmessage-vulnerabilities|ثغرات window.postMessage وسرقة التوكنات]]
 
 ---
 

@@ -24,6 +24,7 @@ flowchart LR
 - [[06-api-and-modern-web/01-rest-api/mass-assignment-json-injection|حقن المعاملات والخصائص (Mass Assignment)]]
 - [[06-api-and-modern-web/01-rest-api/excessive-data-exposure|كشف البيانات الزائدة في الاستجابات (Excessive Data Exposure)]]
 - [[06-api-and-modern-web/01-rest-api/bopla-combined-testing|هجوم BOPLA المتكامل (الدمج بين حقن المعاملات وكشف البيانات)]]
+- [[06-api-and-modern-web/01-rest-api/secondary-context-and-cspt|تخطي المسارات في سياق الـ API الخلفي والعميل (Secondary-Context Path Traversal & CSPT - API10)]]
 - 📖 [[06-api-and-modern-web/01-rest-api/mass-assignment-full-guide|الدليل الشامل الكامل لثغرات Mass Assignment و Data Exposure (569 سطراً)]]
 - 📖 [[06-api-and-modern-web/01-rest-api/api-session-bugs|ثغرات جلسات الـ API وإدارتها (472 سطراً)]]
 

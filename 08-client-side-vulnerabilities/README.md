@@ -32,3 +32,6 @@ flowchart TD
 ### 3. [[08-client-side-vulnerabilities/03-open-redirect-and-clickjacking/README|03-open-redirect-and-clickjacking/]] (Open Redirect & UI Redressing)
 - [[08-client-side-vulnerabilities/03-open-redirect-and-clickjacking/open-redirect-oauth-stealing|ثغرات إعادة التوجيه المفتوح ودمجها لسرقة توكنات OAuth]]
 - [[08-client-side-vulnerabilities/03-open-redirect-and-clickjacking/clickjacking-poc-framing|اختطاف النقرات (Clickjacking) وكتابة صفحة الـ PoC]]
+
+### 4. [[08-client-side-vulnerabilities/04-postmessage-and-dom/README|04-postmessage-and-dom/]] (Web Messaging & PostMessage)
+- [[08-client-side-vulnerabilities/04-postmessage-and-dom/postmessage-vulnerabilities|استغلال ثغرات window.postMessage لسرقة التوكنات وتنفيذ DOM XSS]]
