@@ -140,3 +140,4 @@ kr scan "https://api.target.com" -w routes-large.kite
    - 🎯 [[05-business-logic-and-workflows/01-financial-and-payment-logic/negative-price-and-zero-amount|التلاعب بالقيم المالية والسالبة في الـ API]]
 3. **إذا كان الـ API يفتح اتصال WebSockets (`wss://api.target.com/ws`)**:
    - 🎯 [[06-api-and-modern-web/03-websockets/cross-site-websocket-hijacking|CSWSH]] | [[06-api-and-modern-web/03-websockets/unauthenticated-frames-and-injection|حقن إطارات WebSocket]]
+

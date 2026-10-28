@@ -162,3 +162,4 @@ grep -Ei "(\?|\&)(q|search|query|keyword|sort|order|order_by|filter|category|id|
   - ➡️ انتقل فوراً لإكمال الفحص من الخطوة 3 في: [[0000x/02-single-domain-hunting-playbook|🏢 02. مسار النطاق الواحد (Single Domain Playbook)]] (ليفحص معك الكاش، التسجيل، الدخول، 2FA، استعادة كلمة المرور، IDOR، BFLA، الأسعار، رفع الملفات، XXE، و PostMessage).
 - **إذا اخترت نطاق API (مثل `api.target.com` أو `graphql.target.com`)**:
   - ➡️ انتقل فوراً إلى: [[0000x/04-api-url-hunting-playbook|⚡ 04. مسار واجهات الـ API (API URL Playbook)]].
+

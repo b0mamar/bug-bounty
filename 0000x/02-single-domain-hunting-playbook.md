@@ -212,3 +212,4 @@
      - 🎯 [[08-client-side-vulnerabilities/02-csrf-and-cors/samesite-and-csrf-bypasses|هجمات CSRF وتجاوز SameSite]]
      - 🎯 [[08-client-side-vulnerabilities/03-open-redirect-and-clickjacking/clickjacking-poc-framing|اختطاف النقرات Clickjacking]]
      - 🎯 [[08-client-side-vulnerabilities/03-open-redirect-and-clickjacking/open-redirect-oauth-stealing|إعادة التوجيه المفتوح Open Redirect]]
+

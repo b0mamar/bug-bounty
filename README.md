@@ -58,6 +58,7 @@ flowchart TD
 ## 🗂️ الفهرس الكامل للمستودع
 
 ### 🎯 [[0000x/README|0000x/]] — مسارات الصيد التنفيذية من الصفر حتى آخر ثغرة (End-to-End Hunting Playbooks)
+0. [[0000x/bugs0x|🐞 bugs0x — الفهرس الشامل لأسماء وروابط جميع ثغرات المشروع (79 ثغرة ودليلاً للحفظ السريع)]]
 1. [[0000x/01-wildcard-hunting-playbook|🌐 01. مسار الصيد الكامل لنطاق مفتوح (*.target.com Wildcard Playbook)]]
 2. [[0000x/02-single-domain-hunting-playbook|🏢 02. مسار الصيد الكامل لنطاق موقع واحد (target.com Single Domain Playbook)]]
 3. [[0000x/03-single-url-feature-playbook|🔗 03. مسار الصيد الكامل لرابط محدد أو صفحة واحدة (Single URL Playbook)]]

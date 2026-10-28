@@ -124,3 +124,4 @@ arjun -u "https://target.com/app/v1/profile" -m GET
    - رفع ملفات ⬅️ [[07-server-side-vulnerabilities/03-file-upload-and-traversal/extension-and-mime-bypasses|File Upload RCE]] | [[07-server-side-vulnerabilities/05-xxe-injection/xxe-injection|XXE]]
    - تصدير PDF ⬅️ [[07-server-side-vulnerabilities/01-ssrf/pdf-generators-headless-chrome-ssrf|Headless Chrome PDF SSRF]]
    - عملية مالية أو كوبون ⬅️ [[05-business-logic-and-workflows/01-financial-and-payment-logic/negative-price-and-zero-amount|التلاعب بالسعر]] | [[05-business-logic-and-workflows/04-race-conditions-and-concurrency/single-packet-http2-race|Race Condition]]
+
