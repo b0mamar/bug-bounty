@@ -635,3 +635,4 @@ chmod +x ~/hybrid_recon.sh ~/roi_ranker.py
 - 🏢 **الهدف موقع واحد `target.com`؟** ⬅️ [[0000x/02-single-domain-hunting-playbook|02. مسار النطاق الواحد (Single Domain Playbook)]]
 - 🔗 **اخترت رابطاً من جدول الـ ROI وتريد فحصه بالكامل؟** ⬅️ [[0000x/03-single-url-feature-playbook|03. مسار الرابط المحدد (Single URL Playbook)]]
 - ⚡ **اخترت رابط API من جدول الـ ROI؟** ⬅️ [[0000x/04-api-url-hunting-playbook|04. مسار واجهات الـ API (API URL Playbook)]]
+
