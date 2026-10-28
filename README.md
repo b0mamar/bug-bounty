@@ -57,7 +57,15 @@ flowchart TD
 
 ## 🗂️ الفهرس الكامل للمستودع
 
-### 🧠 [[00-BUGS-MEMORIZATION-SHEET|00-BUGS-MEMORIZATION-SHEET.md]] (جديد! ورقة الحفظ والمذاكرة الذهنية الشاملة)
+### 🎯 [[0000x/README|0000x/]] — مسارات الصيد التنفيذية من الصفر حتى آخر ثغرة (End-to-End Hunting Playbooks)
+1. [[0000x/01-wildcard-hunting-playbook|🌐 01. مسار الصيد الكامل لنطاق مفتوح (*.target.com Wildcard Playbook)]]
+2. [[0000x/02-single-domain-hunting-playbook|🏢 02. مسار الصيد الكامل لنطاق موقع واحد (target.com Single Domain Playbook)]]
+3. [[0000x/03-single-url-feature-playbook|🔗 03. مسار الصيد الكامل لرابط محدد أو صفحة واحدة (Single URL Playbook)]]
+4. [[0000x/04-api-url-hunting-playbook|⚡ 04. مسار الصيد الكامل لواجهات وروابط الـ API (API URL Playbook)]]
+
+---
+
+### 🧠 [[00-BUGS-MEMORIZATION-SHEET|00-BUGS-MEMORIZATION-SHEET.md]] (ورقة الحفظ والمذاكرة الذهنية الشاملة)
 > بطاقات الحفظ الذهنية لجميع الثغرات وأماكن تواجدها + مطابقة 100% لـ **OWASP Web Top 10** و **OWASP API Top 10**.
 
 ### 📋 [[00-MASTER-CHECKLIST|00-MASTER-CHECKLIST.md]]
