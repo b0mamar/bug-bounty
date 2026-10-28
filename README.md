@@ -61,6 +61,7 @@ flowchart TD
 0. [[0000x/bugs0x|🐞 bugs0x — الفهرس الشامل لأسماء وروابط جميع ثغرات المشروع (79 ثغرة ودليلاً للحفظ السريع)]]
 - 🌐 [[0000x/browser-internals-and-storage|🌐 browser-internals-and-storage — تشريح المتصفح الشامل: رحلة التوكن في الرابط، LocalStorage، قاعدة البيانات المحلية IndexedDB، الـ Cache، وقانون SOP]]
 - 📡 [[0000x/http-requests-responses-and-headers|📡 http-requests-responses-and-headers — المرجع الشامل للطلبات والاستجابات: كيف يعالج الـ Backend الترويسات المخصصة؟ وكل حالات Origin و CORS و Cache]]
+- 🕵️‍♂️ [[0000x/ip-rotation-and-anti-ban-guide|🕵️‍♂️ ip-rotation-and-anti-ban-guide — دليل المحترفين لتدوير الـ IP وتجنب الحظر (AWS API Gateway IP Rotate، بروكسي SOCKS5 المعزول، وتجاوز بصمة TLS JA3/JA4)]]
 - ⚡ [[0000x/recon-full-guide|🚀 recon-full-guide — الدليل الشامل للاستطلاع الهجين الخفيف (Ars0n + NahamSec) + سكربت حاسبة الـ ROI وترتيب الروابط]]
 1. [[0000x/01-wildcard-hunting-playbook|🌐 01. مسار الصيد الكامل لنطاق مفتوح (*.target.com Wildcard Playbook)]]
 2. [[0000x/02-single-domain-hunting-playbook|🏢 02. مسار الصيد الكامل لنطاق موقع واحد (target.com Single Domain Playbook)]]
