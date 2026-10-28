@@ -190,3 +190,4 @@ $$\text{Origin} = \text{Scheme (Protocol)} + \text{Hostname (Domain)} + \text{Po
    * هل ترى مجلداً برتقالياً مائلاً اسمه `webpack://` أو `src/`؟ هذا يعني أن المطورين نسوا ملفات الـ **Source Maps (`.js.map`)** مفعلة! يمكنك قراءة كود الـ React/TypeScript الأصلي بتعليقات المطورين كاملة!
 5. **انتقل الآن لملف الترويسات والطلبات**:
    * افتح الملف المكمل لهذا الدليل: **[[0000x/http-requests-responses-and-headers|📡 تشريح الطلبات والاستجابات والترويسات (HTTP Requests, Responses & Custom Headers)]]** لتفهم كيف يقرأ الـ Backend كل ترويسة ترسلها من المتصفح أو من Burp Suite!
+
