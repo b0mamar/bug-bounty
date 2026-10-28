@@ -33,4 +33,5 @@ flowchart TD
 | **2. [[0000x/02-single-domain-hunting-playbook\|02-single-domain-hunting-playbook.md]]** | عندما يعطيك البرنامج موقعاً واحداً مثل `app.target.com` | من الدقيقة الأولى في Firefox (`..;/` وكشف المحرك)، ثم الأرشيف والـ JS، ثم الدخول بـ Burp وفحص التسجيل والدخول والـ IDOR والمنطق والـ SSRF حتى آخر ثغرة. |
 | **3. [[0000x/03-single-url-feature-playbook\|03-single-url-feature-playbook.md]]** | عندما تكون أمام رابط واحد محدد `https://target.com/page?id=1` | كيف تفكك هذا الرابط الواحد (المسار، المعاملات، الترويسات، الكاش، الـ DOM، وحقول الإدخال) وتختبر عليه كل ثغرات المشروع بالترتيب. |
 | **4. [[0000x/04-api-url-hunting-playbook\|04-api-url-hunting-playbook.md]]** | عندما يكون الهدف `api.target.com` أو `/api/v1/*` أو `/graphql` | من اكتشاف المسارات المخفية والـ Swagger والـ Introspection، ثم فحص التوكنات و BOLA و BFLA و Mass Assignment و CSPT وحقن قواعد البيانات و XXE. |
+| **5. [[01-reconnaissance/ars0n\|🔥 ars0n.md — الدليل الشامل لأداة Ars0n Framework v2]]** | عندما تريد تشغيل أداة الاستطلاع الآلية الشاملة (50+ أداة + واجهة رسومية) | طريقة تثبيتها عبر Docker، ماذا تحتوي من أدوات، كيف ترتب لك الأهداف حسب الـ ROI Score، وماذا تفعل بمخرجاتها. |
 

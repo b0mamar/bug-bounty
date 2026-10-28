@@ -172,3 +172,4 @@
 | 77 | **CSRF & SameSite Cookie Bypasses**<br>تزوير الطلبات عبر المواقع وتجاوز SameSite | تنفيذ عمليات حساسة نيابة عن الضحية بحذف التوكن أو تغيير الطريقة إلى `GET` أو `text/plain`. | [[08-client-side-vulnerabilities/02-csrf-and-cors/samesite-and-csrf-bypasses\|samesite-and-csrf-bypasses]] |
 | 78 | **Open Redirect & OAuth Token Stealing**<br>إعادة التوجيه المفتوح وسرقة توكنات الدخول | استغلال معامل `?redirect=` لتحويل الضحية لموقع خارجي أو سرقة كود تفعيل OAuth من ترويسة `Referer` أو الرابط. | [[08-client-side-vulnerabilities/03-open-redirect-and-clickjacking/open-redirect-oauth-stealing\|open-redirect-oauth-stealing]] |
 | 79 | **Clickjacking (UI Redressing)**<br>اختطاف النقرات عبر الإطارات الشفافة | وضع صفحة حساسة تفتقر لـ `X-Frame-Options` داخل `iframe` شفاف لخداع الضحية بالنقر على زر خفي. | [[08-client-side-vulnerabilities/03-open-redirect-and-clickjacking/clickjacking-poc-framing\|clickjacking-poc-framing]] |
+

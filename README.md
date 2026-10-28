@@ -76,7 +76,8 @@ flowchart TD
 
 ### 🔭 [[01-reconnaissance/README|01-reconnaissance/]]
 0. [[01-reconnaissance/00-hunting-compass-and-approaches|🧭 بوصلة الصائد الشاملة: من أين تبدأ؟ ومدارس الصيد الأربع + الاستطلاع الموجه بالثغرة]]
-1. [[01-reconnaissance/browser-engine-and-url-tricks|🦊 كورس الصيد السريع من المتصفح: كشف محرك الموقع، خدعة ..;/، واكتشاف LFI بدون أدوات]]
+1. [[01-reconnaissance/ars0n|🔥 الدليل الشامل لأداة ومنصة Ars0n Framework v2 (التثبيت، الـ 50+ أداة، ومخرجات الـ ROI)]]
+2. [[01-reconnaissance/browser-engine-and-url-tricks|🦊 كورس الصيد السريع من المتصفح: كشف محرك الموقع، خدعة ..;/، واكتشاف LFI بدون أدوات]]
 2. [[01-reconnaissance/01-scope-and-asset-discovery|01. اكتشاف النطاق والأصول المؤسسية]]
 3. [[01-reconnaissance/02-subdomain-enumeration|02. استخراج وتصفية النطاقات الفرعية]]
 4. [[01-reconnaissance/03-port-scanning-and-probing|03. فحص المنافذ والخدمات الحية]]
