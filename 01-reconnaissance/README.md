@@ -25,6 +25,7 @@ flowchart TD
 | الملف | الوصف | الأدوات المستخدمة |
 |---|---|---|
 | [[01-reconnaissance/00-hunting-compass-and-approaches|🧭 بوصلة الصائد: من أين تبدأ؟ ومدارس الصيد الأربع]] | **ابدأ من هنا!** مقارنة المدارس الأربع وجدول الاستطلاع الموجه بالثغرة وخطة أول 60 دقيقة | `Bug-First Recon`, `4 Hunting Schools` |
+| [[0000x/recon-full-guide|🚀 الاستطلاع الهجين الخفيف (Ars0n + NahamSec) وحاسبة الـ ROI]] | **بديل Ars0n الخفيف بدون Docker!** يدمج أدوات Ars0n و NahamSec مع سكربت حساب وترتيب أفضل النطاقات والروابط (`roi_ranker.py`) + ملف JSON لتطبيق React | `subfinder`, `cewl`, `httpx -json`, `uro`, `roi_ranker.py` |
 | [[01-reconnaissance/ars0n|🔥 الدليل الشامل لمنصة وأداة Ars0n Framework v2]] | شرح الـ 50+ أداة بداخلها، طريقة التثبيت عبر Docker، المسارات الثلاثة، وخوارزمية ترتيب الأهداف ROI | `ars0n-framework-v2`, `Docker`, `ROI Score`, `50+ Tools` |
 | [[01-reconnaissance/browser-engine-and-url-tricks|🦊 أسرار المتصفح وخدعة ..;/ وكشف المحرك]] | كيف تكتشف محرك الموقع من Firefox وتستغل `..;/` و `static../` و LFI بدون أي أداة | `Firefox`, `Wappalyzer`, `..;/`, `Parser Logic` |
 | [[01-reconnaissance/01-scope-and-asset-discovery|01. اكتشاف النطاق والأصول]] | اكتشاف أرقام ASN، شبكات CIDR، والاستحواذات | `amass intel`, `bgpview`, `whois` |
