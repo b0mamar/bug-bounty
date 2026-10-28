@@ -177,3 +177,4 @@ flowchart LR
    - [[0000x/03-single-url-feature-playbook|🔗 03. مسار الرابط المحدد (Single URL Playbook)]]
 5. **للرجوع لأي ثغرة بالاسم من الـ 79 ثغرة في مشروعك**:
    - [[0000x/bugs0x|🐞 bugs0x — الفهرس الشامل لجميع ثغرات المشروع]]
+
