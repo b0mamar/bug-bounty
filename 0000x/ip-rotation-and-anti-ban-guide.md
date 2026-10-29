@@ -231,3 +231,4 @@ ffuf -u https://target.com/FUZZ -w wordlist.txt -rate 25 -ac
 | **أفحص نقطة نهاية حساسة (`/login`, `/otp`, `/api/`) تحظر الـ IP بعد 5 طلبات** | استخدم **AWS API Gateway (`IP Rotate` في Burp أو `FireProx` في الـ CLI)** ليعطيك عنوان IP جديداً مع كل طلب! |
 | **أداة الـ CLI أو سكربت الـ Python يُحظر فوراً (`403 Cloudflare`) بينما المتصفح يفتح الموقع عادي!** | المشكلة ليست في الـ IP بل في **بصمة الـ TLS (`JA3/JA4`)**! استخدم `httpx -tlsi` أو مكتبة `curl_cffi` (`impersonate="chrome120"`). |
 | **الـ API يرجع `429 Too Many Requests` على عملية تسجيل الدخول أو الـ OTP** | جرب ترويسات تزوير الـ IP (`X-Forwarded-For: 127.0.0.1`) + حيل [[03-authentication-workflow/02-login-and-sessions/rate-limit-bypasses\|تجاوز Rate Limit]]. |
+
