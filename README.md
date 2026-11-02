@@ -59,6 +59,7 @@ flowchart TD
 
 ### 🎯 [[0000x/README|0000x/]] — مسارات الصيد التنفيذية من الصفر حتى آخر ثغرة (End-to-End Hunting Playbooks)
 - 🧠 [[0000x/save|🧠 save — الخلاصة الصافية: هذا فقط ما تحتاج حفظه في عقلك! (المشهد في الموقع ⬅️ الفكرة في سطر واحد ⬅️ رابط الملف)]]
+- 🔍 [[0000x/save2|🔍 save2 — قاموس الثغرات الشامل: التعريف البرمجي، أين تجدها، وبصمات الـ Request والـ Response لجميع الـ 79 ثغرة]]
 0. [[bugs0xs|🐞 bugs0x — الفهرس الشامل لأسماء وروابط جميع ثغرات المشروع (79 ثغرة ودليلاً للحفظ السريع)]]
 - 🌐 [[0000x/browser-internals-and-storage|🌐 browser-internals-and-storage — تشريح المتصفح الشامل: رحلة التوكن في الرابط، LocalStorage، قاعدة البيانات المحلية IndexedDB، الـ Cache، وقانون SOP]]
 - 📡 [[0000x/http-requests-responses-and-headers|📡 http-requests-responses-and-headers — المرجع الشامل للطلبات والاستجابات: كيف يعالج الـ Backend الترويسات المخصصة؟ وكل حالات Origin و CORS و Cache]]
