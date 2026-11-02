@@ -1,4 +1,4 @@
-> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[0000x/README|🎯 0000x المسارات التنفيذية]] / [[0000x/bugs0x|🐞 فهرس جميع الثغرات (bugs0x)]] / [[01-reconnaissance/ars0n|🔥 أداة Ars0n]] / [[01-reconnaissance/nahamsec-best-practice|⚡ منهجية NahamSec]]
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[0000x/README|🎯 0000x المسارات التنفيذية]] / [[bugs0xs|🐞 فهرس جميع الثغرات (bugs0x)]] / [[01-reconnaissance/ars0n|🔥 أداة Ars0n]] / [[01-reconnaissance/nahamsec-best-practice|⚡ منهجية NahamSec]]
 
 ---
 
@@ -566,7 +566,7 @@ chmod +x ~/hybrid_recon.sh ~/roi_ranker.py
 
 ## 📂 القسم الخامس: ماذا ستجد في مجلد المخرجات بعد انتهاء السكربت؟ وكيف تصطاد بها؟
 
-بعد انتهاء السكربت، لن تحتاج للبحث العشوائي أبداً؛ افتح مجلد `reports/` ومجلد `vulns/` واتبع هذا الجدول المباشر المربوط بـ [[0000x/bugs0x|فهرس جميع الثغرات (bugs0x)]]:
+بعد انتهاء السكربت، لن تحتاج للبحث العشوائي أبداً؛ افتح مجلد `reports/` ومجلد `vulns/` واتبع هذا الجدول المباشر المربوط بـ [[bugs0xs|فهرس جميع الثغرات (bugs0x)]]:
 
 | الملف الناتج | ماذا يحتوي؟ | ماذا تفعل به فوراً؟ |
 |---|---|---|
@@ -630,7 +630,7 @@ chmod +x ~/hybrid_recon.sh ~/roi_ranker.py
 ---
 
 ## 🔗 روابط سريعة للانتقال الفوري بعد انتهاء السكربت:
-- 🐞 **تريد تذكر جميع الثغرات الـ 79؟** ⬅️ [[0000x/bugs0x|bugs0x — الفهرس الشامل لجميع الثغرات]]
+- 🐞 **تريد تذكر جميع الثغرات الـ 79؟** ⬅️ [[bugs0xs|bugs0x — الفهرس الشامل لجميع الثغرات]]
 - 🌐 **الهدف نطاق مفتوح `*.target.com`؟** ⬅️ [[0000x/01-wildcard-hunting-playbook|01. مسار النطاق المفتوح (Wildcard Playbook)]]
 - 🏢 **الهدف موقع واحد `target.com`؟** ⬅️ [[0000x/02-single-domain-hunting-playbook|02. مسار النطاق الواحد (Single Domain Playbook)]]
 - 🔗 **اخترت رابطاً من جدول الـ ROI وتريد فحصه بالكامل؟** ⬅️ [[0000x/03-single-url-feature-playbook|03. مسار الرابط المحدد (Single URL Playbook)]]

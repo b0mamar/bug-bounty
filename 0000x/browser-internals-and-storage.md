@@ -1,4 +1,4 @@
-> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[0000x/README|🎯 0000x المسارات التنفيذية]] / [[0000x/http-requests-responses-and-headers|📡 تشريح الطلبات والاستجابات والترويسات]] / [[0000x/bugs0x|🐞 فهرس جميع الثغرات (bugs0x)]]
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[0000x/README|🎯 0000x المسارات التنفيذية]] / [[0000x/http-requests-responses-and-headers|📡 تشريح الطلبات والاستجابات والترويسات]] / [[bugs0xs|🐞 فهرس جميع الثغرات (bugs0x)]]
 
 ---
 

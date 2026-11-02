@@ -1,4 +1,4 @@
-> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[01-reconnaissance/README|🔭 01. الاستطلاع والاستكشاف]] / [[0000x/README|🎯 0000x مسارات الصيد]] / [[0000x/bugs0x|🐞 bugs0x كل الثغرات]]
+> 🧭 **Obsidian Navigation**: [[README|🏠 الرئيسية]] / [[01-reconnaissance/README|🔭 01. الاستطلاع والاستكشاف]] / [[0000x/README|🎯 0000x مسارات الصيد]] / [[bugs0xs|🐞 bugs0x كل الثغرات]]
 
 ---
 
@@ -176,5 +176,5 @@ flowchart LR
 4. **إذا وجدت رابطاً أو معاملاً مثيراً للاهتمام في نتائج Arjun، طبق عليه مسار الرابط الواحد**:
    - [[0000x/03-single-url-feature-playbook|🔗 03. مسار الرابط المحدد (Single URL Playbook)]]
 5. **للرجوع لأي ثغرة بالاسم من الـ 79 ثغرة في مشروعك**:
-   - [[0000x/bugs0x|🐞 bugs0x — الفهرس الشامل لجميع ثغرات المشروع]]
+   - [[bugs0xs|🐞 bugs0x — الفهرس الشامل لجميع ثغرات المشروع]]
 
