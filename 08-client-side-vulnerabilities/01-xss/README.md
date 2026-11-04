@@ -5,8 +5,9 @@
 
 ## 📑 محتويات قسم XSS
 
-1. [[08-client-side-vulnerabilities/01-xss/input-filtering-and-escaping-verification|🔬 فحص واكتشاف فلترة وتشفير وتفادي المدخلات (Input Filtering, Encoding & Escaping Verification)]]
-2. [[08-client-side-vulnerabilities/01-xss/reflected-xss-methodology|🪞 منهجية اكتشاف XSS المنعكس (Reflected XSS)]]
+1. [[08-client-side-vulnerabilities/01-xss/all-characters-filtering-test|🧪 اختبار فحص وتصفية جميع الرموز بضربة واحدة (All Characters Filtering Test)]]
+2. [[08-client-side-vulnerabilities/01-xss/input-filtering-and-escaping-verification|🔬 فحص واكتشاف فلترة وتشفير وتفادي المدخلات (Input Filtering, Encoding & Escaping Verification)]]
+3. [[08-client-side-vulnerabilities/01-xss/reflected-xss-methodology|🪞 منهجية اكتشاف XSS المنعكس (Reflected XSS)]]
 3. [[08-client-side-vulnerabilities/01-xss/stored-xss-methodology|💾 منهجية اكتشاف XSS المخزن (Stored XSS)]]
 4. [[08-client-side-vulnerabilities/01-xss/dom-xss-sources-and-sinks|🌐 ثغرات DOM XSS ومصادر الإدخال ومصبات التنفيذ (Sources & Sinks)]]
 5. [[08-client-side-vulnerabilities/01-xss/waf-bypass-and-payloads|🛡️ تجاوز الجدران النارية وفلاتر WAF (WAF Bypass Payloads)]]
