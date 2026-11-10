@@ -39,15 +39,15 @@
 
 ### 💡 ملخص سريع لآليات SSTI
 
-| المختبر | المحرك/اللغة | نوع الاستغلال | المفتاح |
-| :--- | :--- | :--- | :--- |
-| **1. Basic (ERB)** | Ruby/ERB | تنفيذ أوامر مباشر | `<%= system(...) %>` |
-| **2. Basic (Code Context)** | Python/Tornado | الهروب من سياق التعبير | `}}{% import os %}{{os.system(...)` |
-| **3. Using Documentation** | Java/Freemarker | استغلال موثق | `?new()` + `Execute` class |
-| **4. Unknown Language** | (متغير) | تحديد المحرك أولاً | `${7*7}`، `{{7*7}}`، `<%= 7*7 %>` |
-| **5. Sandboxed** | Java/Freemarker | الهروب من الصندوق الرملي | سلسلة `getClass()...getProtectionDomain()...` |
-| **6. Information Disclosure** | Python/Django | تسريب بيانات | `{% debug %}` → `{{settings.SECRET_KEY}}` |
-| **7. Custom Exploit** | PHP/Twig (مخصص) | استغلال منطق الأعمال | `setAvatar` → `gdprDelete()` |
+| المختبر                       | المحرك/اللغة    | نوع الاستغلال            | المفتاح                                       |
+| :---------------------------- | :-------------- | :----------------------- | :-------------------------------------------- |
+| **1. Basic (ERB)**            | Ruby/ERB        | تنفيذ أوامر مباشر        | `<%= system(...) %>`                          |
+| **2. Basic (Code Context)**   | Python/Tornado  | الهروب من سياق التعبير   | `}}{% import os %}{{os.system(...)`           |
+| **3. Using Documentation**    | Java/Freemarker | استغلال موثق             | `?new()` + `Execute` class                    |
+| **4. Unknown Language**       | (متغير)         | تحديد المحرك أولاً       | `${7*7}`، `{{7*7}}`، `<%= 7*7 %>`             |
+| **5. Sandboxed**              | Java/Freemarker | الهروب من الصندوق الرملي | سلسلة `getClass()...getProtectionDomain()...` |
+| **6. Information Disclosure** | Python/Django   | تسريب بيانات             | `{% debug %}` → `{{settings.SECRET_KEY}}`     |
+| **7. Custom Exploit**         | PHP/Twig (مخصص) | استغلال منطق الأعمال     | `setAvatar` → `gdprDelete()`                  |
 
 **تذكير أساسي**: جوهر SSTI هو **إقناع محرك القوالب بتقييم مدخلاتك ككود**. ابدأ دائمًا بـ **`${7*7}` أو `{{7*7}}` أو `<%= 7*7 %>`** لتحديد ما إذا كان هناك تقييم وما هو المحرك. ثم انتقل من "قراءة المتغيرات" إلى "تنفيذ الأوامر" باستخدام التوثيق أو الاستغلالات المعروفة. إذا كان هناك صندوق رملي، فابحث عن **سلسلة استدعاءات (method chaining)** تصل إلى فئة خطرة. إذا كان الهدف هو تسريب بيانات، فابحث عن كائنات مثل `settings` أو `debug`.
 
@@ -93,7 +93,7 @@ flowchart TD
     %% فرع الدولار
     D1 -- "أعادت 49" --> D2["احقن: ${7*'7'}"]
     D2 -- "أعادت 49" --> Velocity["Apache Velocity (Java)"]
-    D2 -- "أعادت 7777777 أو خطأ" --> FreeMarker["Apache FreeMarker (Java)"]
+    D2 -- "أاحقن: ${7عادت 7777777 أو خطأ" --> FreeMarker["Apache FreeMarker (Java)"]
     D1 -- "أعادت azb" --> Mako["احقن: ${\"z\".join(\"ab\")}<br/>Mako (Python)"]
     D1 -- "أعادت ab" --> Smarty1["احقن: a{*comment*}b<br/>Smarty (PHP)"]
 
